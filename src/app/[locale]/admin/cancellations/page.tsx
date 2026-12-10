@@ -2,7 +2,7 @@ import { getLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { reviewCancellationRequestAction } from '@/actions/admin';
 import { requireAdmin } from '@/lib/auth/dal';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { listPendingCancellationRequestsAdmin } from '@/lib/services/admin';
 import { AdminFlash } from '@/components/admin/AdminFlash';
 import { AutoRefresh } from '@/components/AutoRefresh';
@@ -33,7 +33,7 @@ export default async function AdminCancellationRequests({ searchParams }: { sear
                 </p>
                 <p className="text-sm">{request.customer} · <a href={`mailto:${encodeURI(request.email)}`} className="underline">{request.email}</a></p>
                 <p className="text-sm text-neutral-600">
-                  Requested {formatDate(request.requestedAt, locale)} · {formatMoney(request.totalCents, locale)} · order status: {request.orderStatus.replace(/_/g, ' ')}
+                  Requested {formatAlbanianDateTime(request.requestedAt)} · {formatMoney(request.totalCents, locale)} · order status: {request.orderStatus.replace(/_/g, ' ')}
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">

@@ -1,5 +1,5 @@
 import { PDFDocument, rgb, StandardFonts, type PDFFont, type PDFPage } from 'pdf-lib';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { getOrderForAdmin } from '@/lib/services/admin';
 import { requireAdmin } from '@/lib/auth/dal';
 
@@ -78,7 +78,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
   page.drawText('INVOICE', { x: MARGIN, y, font: bold, size: 22, color: BRAND });
   drawRight(page, `Order ${order.orderNumber}`, PAGE_WIDTH - MARGIN, y + 2, bold, 11);
   y -= 24;
-  page.drawText(`Issued ${formatDate(order.createdAt, order.locale)}`, { x: MARGIN, y, font: regular, size: 10, color: INK });
+  page.drawText(`Issued ${formatAlbanianDateTime(order.createdAt)}`, { x: MARGIN, y, font: regular, size: 10, color: INK });
   page.drawText(`Status: ${order.status.replace(/_/g, ' ')}`, { x: MARGIN, y: y - 16, font: regular, size: 10, color: INK });
   y -= 38;
 

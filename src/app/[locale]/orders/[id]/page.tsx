@@ -5,7 +5,7 @@ import { Link } from '@/i18n/navigation';
 import { requireUser } from '@/lib/auth/dal';
 import { requestMyOrderCancellationAction } from '@/actions/orders';
 import { USER_CANCELLABLE } from '@/lib/constants';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { idSlug } from '@/lib/slug';
 import { getUserOrder } from '@/lib/services/orders';
 import { AutoRefresh } from '@/components/AutoRefresh';
@@ -56,7 +56,7 @@ export default async function OrderPage({ params, searchParams }: Props) {
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold">#{order.orderNumber}</h1>
-          <p className="text-sm text-neutral-600">{formatDate(order.createdAt, locale)}</p>
+          <p className="text-sm text-neutral-600">{formatAlbanianDateTime(order.createdAt)}</p>
         </div>
         <StatusBadge status={order.status} />
       </div>

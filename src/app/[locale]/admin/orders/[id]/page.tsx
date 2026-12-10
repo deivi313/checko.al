@@ -4,7 +4,7 @@ import { Link } from '@/i18n/navigation';
 import { reviewCancellationRequestAction } from '@/actions/admin';
 import { requireAdmin } from '@/lib/auth/dal';
 import { ORDER_TRANSITIONS } from '@/lib/constants';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { getOrderForAdmin, listOrderCancellationRequestsAdmin } from '@/lib/services/admin';
 import { AdminFlash } from '@/components/admin/AdminFlash';
 import { ConfirmButton } from '@/components/ConfirmButton';
@@ -28,7 +28,7 @@ export default async function AdminOrderPage({ params, searchParams }: { params:
       <Link href="/admin/orders" className="text-sm underline">← Orders</Link>
       <AdminFlash sp={await searchParams} />
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div><h1 className="text-2xl font-bold">#{order.orderNumber}</h1><p className="text-sm text-neutral-600">{formatDate(order.createdAt, locale)} · language: {order.locale}</p></div>
+        <div><h1 className="text-2xl font-bold">#{order.orderNumber}</h1><p className="text-sm text-neutral-600">{formatAlbanianDateTime(order.createdAt)} · language: {order.locale}</p></div>
         <div className="flex items-center gap-3">
           <StatusBadge status={order.status} size="large" />
           <OrderActionsMenu orderId={order.id} orderNumber={order.orderNumber} status={order.status} archived={Boolean(order.archivedAt)} />
@@ -53,8 +53,8 @@ export default async function AdminOrderPage({ params, searchParams }: { params:
             {cancellationRequests.map((request) => (
               <li key={request.id} className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-3 last:border-0 last:pb-0">
                 <p className="text-sm">
-                  {request.status.toUpperCase()} · requested {formatDate(request.requestedAt, locale)}
-                  {request.reviewedAt && <> · reviewed {formatDate(request.reviewedAt, locale)}{request.reviewer ? ` by ${request.reviewer}` : ''}</>}
+                  {request.status.toUpperCase()} · requested {formatAlbanianDateTime(request.requestedAt)}
+                  {request.reviewedAt && <> · reviewed {formatAlbanianDateTime(request.reviewedAt)}{request.reviewer ? ` by ${request.reviewer}` : ''}</>}
                 </p>
                 {request.status === 'pending' && (
                   <div className="flex gap-2">

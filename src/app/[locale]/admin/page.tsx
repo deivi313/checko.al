@@ -2,7 +2,7 @@ import { getLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { requireAdmin } from '@/lib/auth/dal';
 import { ORDER_STATUSES } from '@/lib/constants';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { getDashboard } from '@/lib/services/admin';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { StatusBadge } from '@/components/StatusBadge';
@@ -64,7 +64,7 @@ export default async function AdminDashboard() {
               {d.recent.map((o) => (
                 <tr key={o.id}>
                   <td><Link href={`/admin/orders/${o.id}`} className="font-medium underline">#{o.orderNumber}</Link></td>
-                  <td>{o.customer}</td><td>{formatDate(o.createdAt, locale)}</td>
+                  <td>{o.customer}</td><td>{formatAlbanianDateTime(o.createdAt)}</td>
                   <td><StatusBadge status={o.status} /></td><td>{formatMoney(o.totalCents, locale)}</td>
                 </tr>
               ))}

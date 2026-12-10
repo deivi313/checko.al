@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { requireUser } from '@/lib/auth/dal';
-import { formatDate, formatMoney } from '@/lib/format';
+import { formatAlbanianDateTime, formatMoney } from '@/lib/format';
 import { getUserOrders } from '@/lib/services/orders';
 import { AutoRefresh } from '@/components/AutoRefresh';
 import { StatusBadge } from '@/components/StatusBadge';
@@ -49,7 +49,7 @@ export default async function OrdersPage({
               <Link href={`/orders/${o.id}`} className="card flex flex-wrap items-center justify-between gap-3 p-4 hover:bg-neutral-50">
                 <div>
                   <p className="font-semibold">#{o.orderNumber}</p>
-                  <p className="text-sm text-neutral-600">{formatDate(o.createdAt, locale)} · {t('items', { count: o.items.reduce((s, i) => s + i.quantity, 0) })}</p>
+                  <p className="text-sm text-neutral-600">{formatAlbanianDateTime(o.createdAt)} · {t('items', { count: o.items.reduce((s, i) => s + i.quantity, 0) })}</p>
                   {o.cancellationRequest && <p className="mt-1 text-sm font-medium text-amber-800">{t(`cancellation_${o.cancellationRequest.status}`)}</p>}
                 </div>
                 <div className="flex items-center gap-4">
