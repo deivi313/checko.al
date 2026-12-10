@@ -1,4 +1,4 @@
-export const CURRENCY = process.env.NEXT_PUBLIC_CURRENCY || 'ALL';
+export const CURRENCY = 'ALL';
 
 export function formatMoney(amount: number, locale: string): string {
   const groupSeparator = locale === 'it' ? '.' : locale === 'sq' ? '\u00a0' : ',';

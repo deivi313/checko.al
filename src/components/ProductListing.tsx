@@ -3,7 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
 import { getBrandsWithCounts, getCategories, isSortKey, listProducts, type CategoryItem } from '@/lib/services/catalog';
-import { CheckIcon } from './icons';
+import { ResetIcon, CheckIcon } from './icons';
+import { FilterDrawer } from './FilterDrawer';
 import { MultiSelectFilter } from './MultiSelectFilter';
 import { Pagination } from './Pagination';
 import { ProductCard } from './ProductCard';
@@ -93,6 +94,10 @@ export async function ProductListing({ locale, basePath, sp, fixedCategoryId, pa
     return s ? `${basePath}?${s}` : basePath;
   };
   const hasFilters = Boolean(current.q || current.product || current.category?.length || current.brand?.length || current.deals || current.stock);
+  const sortOptions = [
+    { value: 'newest', label: t('sortNewest') }, { value: 'price_asc', label: t('sortPriceAsc') },
+    { value: 'price_desc', label: t('sortPriceDesc') }, { value: 'name', label: t('sortName') },
+  ];
 
   const panel = (
     <div className="space-y-6">
@@ -149,20 +154,29 @@ export async function ProductListing({ locale, basePath, sp, fixedCategoryId, pa
       </form>
 
       <div className="grid gap-6 xl:grid-cols-[250px_1fr]">
-        {/* Filters: collapsible on phones, sticky sidebar on desktop */}
-        <details className="card xl:hidden">
-          <summary className="cursor-pointer select-none px-4 py-3 font-semibold">{t('filters')}{hasFilters ? ' •' : ''}</summary>
-          <div className="border-t border-line p-3">{panel}</div>
-        </details>
+        <div className="col-span-full flex items-center gap-2 xl:hidden">
+          <FilterDrawer
+            title={t('filters')}
+            description={t('filterDescription')}
+            closeLabel={t('closeFilters')}
+            showResultsLabel={t('showResults')}
+          >
+            {panel}
+          </FilterDrawer>
+          <SortSelect value={sort} label={t('sort')} options={sortOptions} />
+          <Link href={basePath} scroll={false} className="btn-outline ml-auto min-h-11 px-3" aria-label={t('resetFilters')} title={t('resetFilters')}>
+            <ResetIcon className="h-5 w-5" />
+            <span className="hidden sm:inline">{t('reset')}</span>
+          </Link>
+        </div>
         <aside className="card sticky top-24 hidden h-[70dvh] self-start overflow-y-auto p-3 xl:block">{panel}</aside>
 
         <div>
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm text-neutral-700" aria-live="polite">{t('results', { count: result.total })}</p>
-            <SortSelect value={sort} label={t('sort')} options={[
-              { value: 'newest', label: t('sortNewest') }, { value: 'price_asc', label: t('sortPriceAsc') },
-              { value: 'price_desc', label: t('sortPriceDesc') }, { value: 'name', label: t('sortName') },
-            ]} />
+            <div className="hidden xl:block">
+              <SortSelect value={sort} label={t('sort')} options={sortOptions} variant="select" />
+            </div>
           </div>
           {result.items.length === 0 ? (
             <div className="card p-10 text-center"><p className="font-semibold">{t('noResults')}</p></div>
