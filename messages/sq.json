@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "title": "{site} – Pije dhe artikuj online",
+    "description": "Porosit pije alkoolike, pije joalkoolike, birra, ujë dhe artikuj për lokale online. Pagesa me para në dorë gjatë dorëzimit.",
+    "productDescription": "Bli {title} nga {brand} online. {category} të dorëzuara në derën tuaj, pagesa me para në dorë."
+  },
+  "nav": {
+    "home": "Kryefaqja",
+    "shop": "Dyqani",
+    "deals": "Ofertat javore",
+    "reviews": "Vlerësimet",
+    "search": "Kërko produkte…",
+    "clearSearch": "Pastro kërkimin",
+    "searching": "Duke kërkuar…",
+    "searchError": "Sugjerimet e kërkimit nuk janë të disponueshme tani.",
+    "noSearchMatches": "Nuk u gjet asnjë produkt, markë ose kategori që përputhet.",
+    "productMatches": "Produktet",
+    "brandMatches": "Markat",
+    "categoryMatches": "Kategoritë",
+    "cart": "Shporta",
+    "login": "Hyr",
+    "register": "Regjistrohu",
+    "logout": "Dil",
+    "profile": "Profili",
+    "orders": "Porositë e mia",
+    "admin": "Admin",
+    "language": "Gjuha",
+    "menu": "Hap menunë",
+    "menuTitle": "Menyja",
+    "closeMenu": "Mbyll menunë",
+    "contact": "Kontakt",
+    "skip": "Kalo te përmbajtja"
+  },
+  "footer": {
+    "tagline": "Pije dhe artikuj, të dorëzuara në derën tuaj.",
+    "links": "Lidhje të shpejta",
+    "imageCredits": "Kreditet e imazheve",
+    "rights": "Të gjitha të drejtat e rezervuara."
+  },
+  "support": {
+    "title": "Mbështetje",
+    "faqLink": "Pyetje të shpeshta",
+    "contactUs": "Na kontaktoni",
+    "privacyLink": "Politika e privatësisë",
+    "termsLink": "Kushtet dhe termat",
+    "close": "Mbyll detajet e kontaktit",
+    "contactPlaceholder": "Këto të dhëna shembull janë vetëm vendmbajtëse. Lidhjet e kontaktit do të shtohen kur të kemi të dhënat zyrtare.",
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "location": "Vendndodhja"
+    },
+    "faq": {
+      "title": "Pyetje të shpeshta",
+      "description": "Përgjigje për porositë, konfirmimin e dërgesës, pagesën dhe blerjet në checko.al.",
+      "intro": "Informacion i dobishëm për porositë, dërgesat dhe bashkëpunimin me ne.",
+      "q1": {
+        "question": "Çfarë ndodh pasi bëj një porosi?",
+        "answer": "E marrim porosinë tuaj dhe ju kontaktojmë me telefon në numrin që keni dhënë. Gjatë telefonatës konfirmojmë nëse mund ta përmbushim porosinë dhe biem dakord me ju për një ditë dhe orar të përshtatshëm dorëzimi. Ju lutemi sigurohuni që numri i telefonit të jetë i saktë dhe i arritshëm."
+      },
+      "q2": {
+        "question": "A konfirmohet automatikisht dita dhe ora e dorëzimit?",
+        "answer": "Jo. Dërgimi i porosisë nuk rezervon automatikisht një orar dorëzimi. Pasi të bëni porosinë, do t’ju telefonojmë për të diskutuar dhe konfirmuar ditën dhe orën e dorëzimit. Orari varet nga vendndodhja dhe disponueshmëria e porosisë."
+      },
+      "q3": {
+        "question": "A bashkëpunoni me biznese dhe distributorë privatë?",
+        "answer": "Po. Synojmë të mbështesim biznese si bare, restorante, hotele, dyqane dhe blerës të tjerë profesionalë, si edhe distributorë privatë. Na kontaktoni për furnizim të rregullt, sasi më të mëdha ose kërkesa për produkte. Disponueshmërinë dhe kushtet përkatëse do t’i diskutojmë me ju."
+      },
+      "q4": {
+        "question": "Si mund të paguaj?",
+        "answer": "Aktualisht, arka ofron pagesë me para në dorë gjatë dorëzimit. Detajet e porosisë dhe pagesës mund t’i rishikojmë me ju gjatë telefonatës së konfirmimit."
+      },
+      "q5": {
+        "question": "A mund ta ndryshoj ose anuloj porosinë?",
+        "answer": "Ju lutemi na njoftoni sa më shpejt duke iu përgjigjur telefonatës së konfirmimit ose duke na dërguar një mesazh përmes faqes së kontaktit. Do të përpiqemi t’ju ndihmojmë, por ndryshimi ose anulimi mund të mos jetë i mundur pasi porosia të jetë përgatitur ose nisur."
+      },
+      "q6": {
+        "question": "Ku dhe kur bëni dërgesa?",
+        "answer": "Mundësia dhe orari i dërgesës varen nga destinacioni dhe organizimi aktual. Kur t’ju telefonojmë për konfirmimin e porosisë, do të diskutojmë adresën dhe ditën e orarin e mundshëm të dorëzimit."
+      },
+      "q7": {
+        "question": "A më duhet një llogari për të porositur?",
+        "answer": "Mund të porosisni duke përdorur mënyrat e arkës që shfaqen në faqe, përfshirë porosinë si vizitor kur është e disponueshme. Me një llogari mund të menaxhoni profilin dhe të shihni porositë e lidhura me të."
+      },
+      "q8": {
+        "question": "A janë të gjitha produktet e listuara të disponueshme dhe a ka kufizime moshe?",
+        "answer": "Disponueshmëria mund të ndryshojë, ndaj e verifikojmë porosinë përpara se të konfirmojmë dërgesën. Disa produkte, përfshirë pijet alkoolike, mund t’u shiten vetëm personave që plotësojnë moshën ligjore dhe kërkesat e tjera që zbatohen në vendin e shitjes dhe dorëzimit. Mund t’ju kërkojmë të provoni se i plotësoni kushtet."
+      }
+    },
+    "privacy": {
+      "title": "Politika e privatësisë",
+      "intro": "Kjo politikë shpjegon si i përdor checko.al të dhënat personale kur shfletoni dyqanin, bëni porosi, krijoni llogari ose na kontaktoni.",
+      "updated": "Përditësuar më: 7 dhjetor 2026",
+      "summaryEyebrow": "Përmbledhje e privatësisë",
+      "summaryTitle": "Çfarë përfshin kjo politikë",
+      "summaryBody": "Kjo faqe shpjegon çfarë të dhënash të klientëve mblidhen, pse nevojiten dhe si përdoren për porositë, komunikimin dhe shërbimin.",
+      "fact1Label": "Përdorimi i të dhënave",
+      "fact1Value": "Mbështetje për porositë",
+      "fact2Label": "Privatësia",
+      "fact2Value": "Nuk shiten",
+      "fact3Label": "Kontrolli juaj",
+      "fact3Value": "E drejta e qasjes",
+      "h1": {
+        "title": "Mbledhim vetëm të dhënat e nevojshme",
+        "body": "Informacioni përdoret për llogaritë, porositë dhe organizimin e dërgesave e mbështetjes."
+      },
+      "h2": {
+        "title": "Nuk i shesim të dhënat personale",
+        "body": "Të dhënat ndahen vetëm kur nevojiten për funksionimin e dyqanit, përmbushjen e porosive ose kërkesat ligjore."
+      },
+      "h3": {
+        "title": "Ju ruani kontrollin",
+        "body": "Në varësi të ligjit përkatës, mund të kërkoni qasje, korrigjim ose fshirje të të dhënave tuaja."
+      },
+      "s1": {
+        "title": "Të dhënat që mbledhim",
+        "body": "Në varësi të mënyrës si përdorni faqen, mund të përpunojmë emrin, adresën e emailit, numrin e telefonit, adresën e dorëzimit, qytetin, artikujt dhe historikun e porosive, të dhënat e llogarisë dhe informacionin që vendosni te shënimet e porosisë ose mesazhet. Mund të përpunohen gjithashtu të dhëna bazë teknike dhe sigurie për funksionimin dhe mbrojtjen e faqes."
+      },
+      "s2": {
+        "title": "Si i përdorim të dhënat",
+        "body": "Të dhënat përdoren për krijimin dhe menaxhimin e llogarive, marrjen dhe përmbushjen e porosive, telefonimin për të konfirmuar disponueshmërinë dhe organizimin e dërgesës, ofrimin e mbështetjes, përgjigjen ndaj mesazheve, sigurinë e faqes dhe përmbushjen e detyrimeve ligjore."
+      },
+      "s3": {
+        "title": "Ruajtja në shfletues dhe teknologjitë e domosdoshme",
+        "body": "Faqja mund të përdorë ruajtje të domosdoshme në shfletues ose teknologji të ngjashme për të mbajtur shportën, sesionet e hyrjes, për të mbrojtur formularët dhe për të ofruar funksionet bazë. Bllokimi i tyre mund të pengojë disa funksione. Kjo politikë nuk pretendon se përdoren teknologji opsionale analitike ose reklamimi."
+      },
+      "s4": {
+        "title": "Kur i ndajmë të dhënat",
+        "body": "Mund të ndajmë vetëm të dhënat e nevojshme me ofruesit që ndihmojnë në funksionimin e dyqanit, si ofruesit e pritjes së faqes, emailit dhe mbështetjes së porosive ose dërgesave. Mund t’i zbulojmë të dhënat kur e kërkon ligji, për të mbrojtur njerëzit ose shërbimin, ose për t’iu përgjigjur një kërkese të ligjshme. Nuk i shesim të dhënat personale."
+      },
+      "s5": {
+        "title": "Ruajtja dhe siguria",
+        "body": "Të dhënat i ruajmë për aq kohë sa është e arsyeshme për ofrimin e shërbimit, menaxhimin e porosive dhe llogarive, zgjidhjen e mosmarrëveshjeve, sigurinë dhe përmbushjen e kërkesave ligjore. Përdorim masa të arsyeshme mbrojtëse, por asnjë transmetim ose sistem ruajtjeje në internet nuk mund të garantohet plotësisht i sigurt."
+      },
+      "s6": {
+        "title": "Zgjedhjet dhe të drejtat tuaja",
+        "body": "Në varësi të ligjit që zbatohet për ju, mund të kërkoni qasje, korrigjim, fshirje ose kopje të të dhënave personale, si dhe të kundërshtoni ose kufizoni disa përpunime. Mund të përditësoni të dhënat e llogarisë përmes mjeteve të disponueshme. Për kërkesa privatësie, përdorni faqen e kontaktit dhe jepni informacion të mjaftueshëm që t’ju përgjigjemi."
+      },
+      "s7": {
+        "title": "Fëmijët, ndryshimet dhe kontakti",
+        "body": "Dyqani nuk është menduar që fëmijët të bëjnë porosi. Produktet me kufizim moshe mund të blihen vetëm nga personat që kanë të drejtë ligjore. Mund ta përditësojmë këtë politikë kur ndryshojnë shërbimi ose kërkesat ligjore; versioni i fundit do të jetë në këtë faqe. Për pyetje ose kërkesa për privatësinë, vizitoni faqen e kontaktit."
+      }
+    },
+    "terms": {
+      "title": "Kushtet dhe termat",
+      "intro": "Këto kushte zbatohen kur shfletoni ose përdorni dyqanin online checko.al. Ju lutemi lexojini para se të bëni porosi.",
+      "updated": "Përditësuar më: 7 dhjetor 2026",
+      "summaryEyebrow": "Përmbledhje e kushteve",
+      "summaryTitle": "Çfarë përcaktojnë këto kushte",
+      "summaryBody": "Kjo faqe përshkruan përdorimin e dyqanit, mënyrën e trajtimit të porosive dhe përgjegjësitë që zbatohen kur blini produkte.",
+      "fact1Label": "Fusha",
+      "fact1Value": "Përdorimi i faqes",
+      "fact2Label": "Porositë",
+      "fact2Value": "Konfirmohen veçmas",
+      "fact3Label": "Kuadri ligjor",
+      "fact3Value": "Ligji në fuqi",
+      "h1": {
+        "title": "Përdorimi i faqes ka rregulla të qarta",
+        "body": "Klientët duhet ta përdorin faqen në mënyrë të ligjshme dhe të japin të dhëna të sakta të llogarisë dhe dorëzimit."
+      },
+      "h2": {
+        "title": "Porositë duhet të konfirmohen",
+        "body": "Pas porosisë, disponueshmërinë dhe organizimin e dërgesës do t’i konfirmojmë me ju përmes telefonit."
+      },
+      "h3": {
+        "title": "Të drejtat e detyrueshme mbrohen",
+        "body": "Asgjë në këto kushte nuk heq mbrojtjet e konsumatorit që ligjërisht nuk mund të përjashtohen."
+      },
+      "s1": {
+        "title": "Përdorimi i dyqanit",
+        "body": "Duhet të jepni informacion të saktë, ta përdorni faqen në mënyrë të ligjshme dhe të mos pengoni funksionimin ose sigurinë e saj. Jeni përgjegjës për ruajtjen e të dhënave të hyrjes dhe për aktivitetin në llogarinë tuaj."
+      },
+      "s2": {
+        "title": "Produktet dhe disponueshmëria",
+        "body": "Përpiqemi t’i mbajmë të sakta përshkrimet, imazhet dhe çmimet, por mund të ndodhin gabime ose ndryshime. Produktet varen nga disponueshmëria. Nëse një produkt nuk mund të sigurohet ose ndryshojnë hollësi të rëndësishme, do t’ju kontaktojmë për porosinë përpara dorëzimit."
+      },
+      "s3": {
+        "title": "Porositë dhe konfirmimi",
+        "body": "Kur bëni porosi, jepni një numër telefoni të arritshëm dhe të dhëna të sakta të dorëzimit. Pas dërgimit, do t’ju telefonojmë për të konfirmuar disponueshmërinë dhe për të rënë dakord për ditën dhe orën e dorëzimit. Dërgimi i porosisë nuk konfirmon vetvetiu një orar; përmbushja varet nga disponueshmëria e produktit dhe marrëveshja e konfirmuar me ju."
+      },
+      "s4": {
+        "title": "Dorëzimi",
+        "body": "Mundësia dhe koha e dorëzimit varen nga destinacioni, disponueshmëria e produkteve dhe organizimi i punës. Duhet të jepni adresë të plotë dhe të jeni të disponueshëm për të marrë porosinë në orarin e rënë dakord. Do t’ju kontaktojmë nëse duhet të ndryshojnë organizimet."
+      },
+      "s5": {
+        "title": "Çmimet dhe pagesa",
+        "body": "Për porosinë zbatohen çmimet dhe mënyra e pagesës që shfaqen në arkë, me kusht konfirmimin dhe korrigjimin e gabimeve të dukshme përpara përmbushjes. Aktualisht, arka ofron pagesë me para në dorë gjatë dorëzimit. Çdo tarifë dorëzimi ose shumë tjetër specifike për porosinë do t’ju shfaqet ose komunikohet përpara finalizimit."
+      },
+      "s6": {
+        "title": "Ndryshimet, anulimet dhe produktet e kufizuara",
+        "body": "Nëse dëshironi të ndryshoni ose anuloni porosinë, na kontaktoni sa më shpejt përmes faqes së kontaktit ose gjatë telefonatës së konfirmimit. Ndryshimi ose anulimi mund të mos jetë i mundur pas përgatitjes ose nisjes. Produktet me kufizime ligjore moshe ose të tjera mund të blihen vetëm nga klientë që plotësojnë kushtet; mund t’ju kërkojmë dëshmi. Duhet të zbatoni të gjitha ligjet përkatëse."
+      },
+      "s7": {
+        "title": "Kërkesat nga bizneset dhe distributorët",
+        "body": "Bizneset dhe distributorët privatë mund të na kontaktojnë për të diskutuar porosi më të mëdha, furnizim të përsëritur ose kërkesa për produkte. Disponueshmëria, çmimet, dorëzimi dhe çdo kusht i veçantë biznesi duhet të bien dakord me ne; një porosi në faqe nuk krijon vetvetiu marrëveshje shumice ose shpërndarjeje."
+      },
+      "s8": {
+        "title": "Disponueshmëria e shërbimit, përgjegjësia dhe të drejtat ligjore",
+        "body": "Mund të përditësojmë ose pezullojmë përkohësisht pjesë të faqes për mirëmbajtje, siguri ose arsye operative. Asgjë në këto kushte nuk përjashton të drejtat e konsumatorit ose mbrojtje të tjera që ligji nuk lejon të përjashtohen. Këto kushte u nënshtrohen ligjeve të detyrueshme që zbatohen për blerjen tuaj. Për pyetje ose shqetësime, përdorni faqen e kontaktit."
+      }
+    }
+  },
+  "imageCredits": {
+    "title": "Kreditet e imazheve të produkteve",
+    "intro": "Këto foto produktesh përdoren sipas licencave të paraqitura. Ato u kthyen në WebP për ngarkim më të shpejtë; kopjet e modifikuara CC BY-SA ndahen sipas së njëjtës licencë. Faqet burimore lidhen me origjinalet.",
+    "work": "Fotoja",
+    "author": "Autori",
+    "license": "Licenca"
+  },
+  "contact": {
+    "title": "Na kontaktoni",
+    "intro": "Pyetje ose kërkesa të veçanta? Na dërgoni një mesazh dhe do t’ju përgjigjemi me email.",
+    "pageLink": "Vizitoni faqen tonë të kontaktit",
+    "pageTitle": "Rreth nesh dhe kontakt",
+    "pageDescription": "Mësoni rreth {site}, ofertave tona dhe mënyrave për të na gjetur e kontaktuar.",
+    "pageIntro": "Dyqani juaj lokal për pije dhe artikuj të përditshëm, me porosi të thjeshta online dhe dërgesë të përshtatshme.",
+    "brandsTitle": "Markat me të cilat punojmë",
+    "brandsIntro": "Shihni markat që ofrojmë në dyqanin tonë.",
+    "brandsEmpty": "Lista jonë e markave po përditësohet.",
+    "partnerTitle": "Dëshironi të bashkëpunoni me ne?",
+    "partnerText": "Nëse marka ose biznesi juaj dëshiron të bashkëpunojë me ne, na dërgoni një mesazh përmes formularit të kontaktit më poshtë.",
+    "messageUs": "Na dërgoni një mesazh",
+    "storyTitle": "Historia jonë",
+    "storyText": "{site} është një dyqan lokal online i ndërtuar mbi një ide të thjeshtë: blerja e pijeve dhe artikujve të përditshëm duhet të jetë e lehtë. Bashkojmë marka të besuara, porosi të thjeshta online dhe dërgesë të besueshme, me pagesë në dorëzim për më shumë lehtësi. Po rritemi së bashku me komunitetin dhe përqendrohemi te shërbimi i dobishëm, përzgjedhja e kujdesshme dhe një përvojë e këndshme nga shfletimi deri te dërgesa.",
+    "locationTitle": "Na gjeni",
+    "locationAddress": "Rruga Ali Demi",
+    "locationCity": "Tiranë, Shqipëri",
+    "viewMap": "Shihni në hartë",
+    "phoneLabel": "Na telefononi",
+    "phone": "+355 69 123 4567",
+    "emailLabel": "Na dërgoni email",
+    "publicEmail": "checko-al@gmail.com",
+    "name": "Emri juaj",
+    "email": "Emaili juaj",
+    "message": "Mesazhi",
+    "send": "Dërgo mesazhin",
+    "sending": "Duke dërguar…",
+    "sent": "Faleminderit, e morëm mesazhin tuaj. Ekipi i dyqanit do t’ju përgjigjet në adresën e emailit që dhatë."
+  },
+  "pwa": {
+    "install": "Instalo aplikacionin",
+    "iosHelp": "Në iPhone/iPad: shtyp butonin Share, pastaj “Add to Home Screen”."
+  },
+  "home": {
+    "heroKicker": "Pije dhe artikuj, të dorëzuara",
+    "heroTitle": "Gjithçka që ju duhet për të pirë, shërbyer dhe shijuar.",
+    "heroText": "Pije alkoolike, lëngje, pije të gazuara, birra, ujë dhe artikuj. Porosit online dhe paguaj me para në dorë.",
+    "shopNow": "Bli tani",
+    "seeDeals": "Shiko ofertat javore",
+    "brandsTitle": "Bli sipas markës",
+    "brandsSub": "Marka të besueshme, një porosi e thjeshtë.",
+    "brandProducts": "{count, plural, one {# produkt} other {# produkte}}",
+    "brandsPrev": "Markat e mëparshme",
+    "brandsNext": "Markat e radhës",
+    "weeklyDeals": "Ofertat javore",
+    "weeklyDealsSub": "Oferta të zgjedhura, të reja çdo javë.",
+    "viewAll": "Shiko të gjitha",
+    "offerTitle": "Çfarë ofrojmë",
+    "offer1Title": "Dorëzim i shpejtë",
+    "offer1Text": "Porositë konfirmohen shpejt dhe dorëzohen drejt në derën tuaj.",
+    "offer2Title": "Pagesa në dorëzim",
+    "offer2Text": "Nuk ju duhet kartë. Paguani me para në dorë kur mbërrin porosia.",
+    "offer3Title": "Marka të besuara",
+    "offer3Text": "Një gamë e gjerë pijesh alkoolike, pijesh dhe artikujsh nga marka që njihni."
+  },
+  "shop": {
+    "title": "Të gjitha produktet",
+    "metaDescription": "Shfleto pije alkoolike, pije joalkoolike, birra, ujë dhe artikuj. Dorëzim i shpejtë, pagesë me para në dorë.",
+    "categoryDescription": "Bli {name} online. Pagesa me para në dorë.",
+    "weeklyDeals": "Ofertat javore",
+    "weeklyDealsIntro": "Oferta speciale, të paraqitura veçmas nga lista e plotë e produkteve.",
+    "home": "kryefaqja",
+    "search": "Kërko",
+    "category": "Kategoria",
+    "brand": "Marka",
+    "sort": "Rendit sipas",
+    "all": "Të gjitha",
+    "sortNewest": "Më të rejat",
+    "sortPriceAsc": "Çmimi: nga më i ulëti",
+    "sortPriceDesc": "Çmimi: nga më i larti",
+    "sortName": "Emri A–Z",
+    "onlyDeals": "Vetëm ofertat javore",
+    "onlyInStock": "Vetëm në stok",
+    "apply": "Apliko",
+    "reset": "Pastro",
+    "results": "{count, plural, one {# produkt} other {# produkte}}",
+    "categories": "Kategoritë",
+    "brands": "Markat",
+    "allCategories": "Të gjitha kategoritë",
+    "allBrands": "Të gjitha markat",
+    "filters": "Filtrat",
+    "clear": "Pastro filtrat",
+    "searchPlaceholder": "Kërko sipas produktit ose markës…",
+    "clearSearch": "Pastro kërkimin",
+    "searchButton": "Kërko",
+    "noResults": "Nuk u gjet asnjë produkt. Provo filtra të tjerë."
+  },
+  "product": {
+    "weeklyDeal": "Ofertë javore",
+    "outOfStock": "Nuk ka në stok",
+    "addToCart": "Shto në shportë",
+    "quantity": "Sasia",
+    "maxReached": "Keni tashmë sasinë maksimale të disponueshme ({max}) në shportë.",
+    "addedToCart": "U shtuan {quantity} × {title} në shportë",
+    "viewCart": "Shiko shportën",
+    "inStock": "Në stok",
+    "lowStock": "Vetëm {count} të mbetura",
+    "details": "Detajet",
+    "close": "Mbyll",
+    "related": "Mund t’ju pëlqejnë edhe"
+  },
+  "cart": {
+    "title": "Shporta juaj",
+    "itemsInCart": "{count, plural, one {# artikull} other {# artikuj}}",
+    "close": "Mbyll shportën",
+    "empty": "Shporta juaj është bosh.",
+    "continueShopping": "Vazhdo blerjen",
+    "unavailable": "Nuk është më i disponueshëm. Ju lutem hiqeni.",
+    "cartLoadError": "Nuk mund të verifikonim artikujt e shportës tani.",
+    "retry": "Provo përsëri",
+    "maxStock": "Maks. {max} të disponueshme",
+    "remove": "Hiq",
+    "summary": "Përmbledhja e porosisë",
+    "total": "Totali",
+    "codNote": "Pagesa: me para në dorë gjatë dorëzimit. Çmimet përfundimtare konfirmohen kur bëni porosinë.",
+    "fixItems": "Hiqni artikujt e padisponueshëm për të vazhduar.",
+    "checkout": "Vazhdo me porosinë",
+    "clearBasket": "Pastro shportën",
+    "loginRequired": "Shporta juaj ruhet në këtë pajisje. Hyni ose regjistrohuni për të bërë porosinë.",
+    "login": "Hyr për të porositur",
+    "register": "Krijo një llogari"
+  },
+  "checkout": {
+    "title": "Porosia",
+    "backToProducts": "Kthehu te produktet",
+    "chooseCheckout": "Hyni ose krijoni një llogari, ose vazhdoni si mysafir.",
+    "loginOrRegister": "Hyr / Regjistrohu",
+    "continueAsGuest": "Vazhdo si mysafir",
+    "details": "Detajet e dorëzimit",
+    "fullName": "Emri i plotë",
+    "email": "Adresa e emailit",
+    "phone": "Numri i telefonit",
+    "address": "Adresa",
+    "city": "Qyteti",
+    "notes": "Shënime (opsionale)",
+    "notesHint": "P.sh. kati, kodi i derës, ora e preferuar.",
+    "saveDetails": "Ruaj këto detaje në profil për herën tjetër",
+    "summary": "Porosia juaj",
+    "payment": "Pagesa",
+    "cod": "Para në dorë gjatë dorëzimit",
+    "placeOrder": "Bëj porosinë",
+    "placing": "Duke bërë porosinë…",
+    "placedToast": "Porosia u krye me sukses. Faleminderit!",
+    "redirecting": "Porosia u krye. Po ridrejtohemi…",
+    "guestPlaced": "Porosia {orderNumber} u krye me sukses!",
+    "guestPlacedDetails": "Faleminderit për porosinë. Do të përdorim adresën e emailit që dhatë nëse duhet t’ju kontaktojmë."
+  },
+  "orders": {
+    "title": "Porositë e mia",
+    "empty": "Nuk keni ende porosi.",
+    "shop": "Fillo blerjen",
+    "continueShopping": "Vazhdo blerjet",
+    "items": "{count, plural, one {# artikull} other {# artikuj}}",
+    "placedTitle": "Porosia u krye me sukses!",
+    "placedText": "Porosia juaj u konfirmua. Mund ta shikoni dhe të ndiqni statusin e saj më poshtë. Pagesa bëhet me para në dorë gjatë dorëzimit.",
+    "cancelled": "Porosia juaj u anulua.",
+    "total": "Totali",
+    "delivery": "Dorëzimi",
+    "notes": "Shënime",
+    "payment": "Pagesa",
+    "cod": "Para në dorë gjatë dorëzimit",
+    "payment_pending": "Për t’u paguar gjatë dorëzimit",
+    "payment_collected": "E paguar",
+    "payment_void": "E anuluar",
+    "cancel": "Anulo porosinë",
+    "cancelRequest": "Kërko anulimin",
+    "cancelConfirm": "T’i dërgohet administratorit të dyqanit kërkesa për anulim?",
+    "cancelHint": "Mund të kërkoni anulimin kur porosia është në pritje. Ajo anulohet vetëm pasi administratori ta miratojë.",
+    "cancellation_pending": "Kërkesa për anulim është në pritje të shqyrtimit nga administratori.",
+    "cancellation_approved": "Kërkesa për anulim u miratua. Porosia u anulua.",
+    "cancellation_denied": "Kërkesa për anulim u refuzua. Porosia mbetet aktive. Mund të dërgoni një kërkesë tjetër ndërsa porosia është në pritje."
+  },
+  "status": {
+    "pending": "Në pritje",
+    "confirmed": "Konfirmuar",
+    "delivered": "Dorëzuar",
+    "cancelled": "Anuluar"
+  },
+  "profile": {
+    "title": "Profili im",
+    "details": "Të dhënat personale dhe të dorëzimit",
+    "detailsHint": "Këto të dhëna plotësohen automatikisht kur bëni porosinë.",
+    "saved": "U ruajt.",
+    "email": "Email",
+    "name": "Emri i llogarisë",
+    "fullName": "Emri i plotë për dorëzim",
+    "phone": "Numri i telefonit",
+    "address": "Adresa",
+    "city": "Qyteti",
+    "save": "Ruaj ndryshimet",
+    "saving": "Duke ruajtur…",
+    "password": "Ndrysho fjalëkalimin",
+    "passwordVerificationHint": "Dërgoni një kod verifikimi në emailin e llogarisë përpara se të ndryshoni fjalëkalimin. Kodi skadon pas 10 minutash.",
+    "passwordChanged": "Fjalëkalimi u ndryshua. Pajisjet e tjera u shkëputën.",
+    "verificationCodeSent": "Kodi i verifikimit u dërgua në emailin e llogarisë.",
+    "sendVerificationCode": "Dërgo kodin e verifikimit me email",
+    "sendingCode": "Duke dërguar kodin…",
+    "currentPassword": "Fjalëkalimi aktual",
+    "newPassword": "Fjalëkalimi i ri",
+    "confirmPassword": "Rishkruani fjalëkalimin e ri",
+    "passwordHint": "Të paktën 10 karaktere, me shkronja dhe numra.",
+    "changePassword": "Ndrysho fjalëkalimin"
+  },
+  "auth": {
+    "loginTitle": "Hyr",
+    "registerTitle": "Krijo llogarinë tënde",
+    "registerHint": "Vetëm emri, emaili dhe një fjalëkalim. Detajet e dorëzimit mund t’i shtoni më vonë.",
+    "forgotTitle": "Harruat fjalëkalimin?",
+    "forgotHint": "Shkruani emailin dhe do t’ju dërgojmë një kod verifikimi për të rivendosur fjalëkalimin.",
+    "forgotSent": "Nëse ekziston një llogari me atë email, kemi dërguar një kod verifikimi. Kontrolloni kutinë postare.",
+    "resetTitle": "Zgjidh një fjalëkalim të ri",
+    "resetInvalid": "Kjo lidhje është e pavlefshme ose ka skaduar.",
+    "requestNew": "Kërko një lidhje të re",
+    "resetSubmit": "Ruaj fjalëkalimin e ri",
+    "resetDone": "Fjalëkalimi u përditësua. Tani mund të hyni.",
+    "email": "Email",
+    "password": "Fjalëkalimi",
+    "name": "Emri",
+    "newPassword": "Fjalëkalimi i ri",
+    "confirmPassword": "Rishkruani fjalëkalimin e ri",
+    "passwordHint": "Të paktën 10 karaktere, me shkronja dhe numra.",
+    "login": "Hyr",
+    "register": "Krijo llogarinë",
+    "signingIn": "Duke hyrë…",
+    "creating": "Duke krijuar…",
+    "sending": "Duke dërguar…",
+    "saving": "Duke ruajtur…",
+    "sendLink": "Dërgo kodin e verifikimit",
+    "verificationCode": "Kodi i verifikimit me email",
+    "resendCode": "Ridërgo kodin e verifikimit",
+    "showPassword": "Shfaq fjalëkalimin",
+    "hidePassword": "Fshih fjalëkalimin",
+    "forgot": "Harruat fjalëkalimin?",
+    "noAccount": "Nuk keni llogari? Regjistrohuni",
+    "haveAccount": "Keni tashmë llogari? Hyni",
+    "backToLogin": "Kthehu te hyrja"
+  },
+  "reviews": {
+    "title": "Vlerësimet e klientëve",
+    "metaDescription": "Lexoni çfarë thonë klientët tanë për dyqanin tonë.",
+    "count": "{count, plural, one {# vlerësim} other {# vlerësime}}",
+    "editYours": "Ndrysho vlerësimin tënd",
+    "leave": "Lër një vlerësim",
+    "optional": "Opsionale. Na tregoni çfarë mendoni për faqen dhe shërbimin.",
+    "loginToReview": "Hyni për të lënë një vlerësim",
+    "rating": "Vlerësimi",
+    "comment": "Komenti juaj",
+    "submit": "Dërgo vlerësimin",
+    "sending": "Duke dërguar…",
+    "thanks": "Faleminderit për vlerësimin!",
+    "none": "Ende pa vlerësime. Bëhuni i pari!"
+  },
+  "errors": {
+    "login_required": "Ju lutem hyni për të vazhduar.",
+    "rate_limited": "Shumë tentativa. Prisni disa minuta dhe provoni përsëri.",
+    "contact_rate_limited": "Keni arritur kufirin prej 2 mesazhesh në 24 orë për këtë adresë emaili. Ju lutem provoni më vonë.",
+    "invalid_credentials": "Email ose fjalëkalim i pasaktë.",
+    "email_unavailable": "Emaili për rivendosjen e fjalëkalimit nuk është konfiguruar. Ju lutem kontaktoni dyqanin për ndihmë.",
+    "email_send_failed": "Nuk mundëm të dërgonim emailin e verifikimit. Provoni përsëri më vonë ose kontaktoni dyqanin për ndihmë.",
+    "cancellation_request_pending": "Një kërkesë për anulim është tashmë në pritje të shqyrtimit.",
+    "cancellation_request_closed": "Kjo kërkesë për anulim është shqyrtuar tashmë.",
+    "reset_invalid": "Kodi i verifikimit është i pasaktë ose ka skaduar. Kërkoni një kod të ri dhe provoni përsëri.",
+    "cart_empty": "Shporta juaj është bosh.",
+    "cart_too_large": "Shporta ka shumë artikuj të ndryshëm.",
+    "insufficient_stock": "Nuk ka mjaftueshëm stok për: {items}. Ju lutem ulni sasinë në shportë.",
+    "product_unavailable": "Një nga produktet nuk është më i disponueshëm. Kontrolloni shportën.",
+    "quantity_limit": "U tejkalua sasia maksimale për produkt.",
+    "order_not_cancellable": "Kjo porosi nuk mund të anulohet më. Na kontaktoni.",
+    "not_found": "Nuk u gjet.",
+    "forbidden": "Nuk keni leje për këtë veprim.",
+    "invalid_transition": "Ky ndryshim statusi nuk lejohet.",
+    "stock_negative": "Stoku nuk mund të bëhet negativ.",
+    "brand_or_category_missing": "Marka ose kategoria e zgjedhur nuk ekziston më.",
+    "unexpected": "Ndodhi një gabim. Provoni përsëri."
+  },
+  "validation": {
+    "required": "Kjo fushë është e detyrueshme.",
+    "too_long": "Ky tekst është shumë i gjatë.",
+    "email_invalid": "Shkruani një email të vlefshëm.",
+    "email_taken": "Ekziston tashmë një llogari me këtë email.",
+    "password_short": "Përdorni të paktën 10 karaktere.",
+    "password_long": "Fjalëkalimi është shumë i gjatë (maks. 128).",
+    "password_weak": "Përfshini të paktën një shkronjë dhe një numër.",
+    "password_wrong": "Fjalëkalimi aktual është i pasaktë.",
+    "password_same": "Zgjidhni një fjalëkalim që është i ndryshëm nga ai aktual.",
+    "password_mismatch": "Fjalëkalimet nuk përputhen. Shkruani të njëjtin fjalëkalim në të dyja fushat.",
+    "verification_code_invalid": "Shkruani kodin 6-shifror të verifikimit nga emaili.",
+    "phone_invalid": "Shkruani një numër telefoni të vlefshëm.",
+    "number_invalid": "Shkruani një numër të vlefshëm.",
+    "quantity_invalid": "Shkruani një numër të plotë.",
+    "price_invalid": "Shkruani një çmim të vlefshëm, p.sh. 2.50.",
+    "rating_invalid": "Zgjidhni një vlerësim nga 1 në 5.",
+    "image_invalid": "Ky imazh nuk lejohet.",
+    "name_taken": "Ky emër është përdorur tashmë.",
+    "cart_empty": "Shporta juaj është bosh.",
+    "cart_too_large": "Shporta ka shumë artikuj të ndryshëm.",
+    "message_short": "Shkruani të paktën 10 karaktere.",
+    "invalid": "Kjo vlerë nuk është e vlefshme."
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "body": "Faqja që kërkoni nuk ekziston ose është zhvendosur.",
+    "home": "Shko te kryefaqja",
+    "shop": "Shfleto produktet"
+  },
+  "errorPage": {
+    "title": "Ndodhi një gabim",
+    "body": "Ndodhi një gabim i papritur. Provoni përsëri.",
+    "retry": "Provo përsëri",
+    "home": "Shko te kryefaqja"
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "title": "{site} – Bevande e forniture online",
+    "description": "Ordina distillati, bibite, birra, acqua e articoli per il bar online. Pagamento in contanti alla consegna.",
+    "productDescription": "Acquista {title} di {brand} online. {category} consegnati a casa tua, pagamento in contanti alla consegna."
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Negozio",
+    "deals": "Offerte della settimana",
+    "reviews": "Recensioni",
+    "search": "Cerca prodotti…",
+    "clearSearch": "Cancella ricerca",
+    "searching": "Ricerca…",
+    "searchError": "I suggerimenti di ricerca non sono disponibili al momento.",
+    "noSearchMatches": "Nessun prodotto, marchio o categoria corrispondente.",
+    "productMatches": "Prodotti",
+    "brandMatches": "Marchi",
+    "categoryMatches": "Categorie",
+    "cart": "Carrello",
+    "login": "Accedi",
+    "register": "Registrati",
+    "logout": "Esci",
+    "profile": "Profilo",
+    "orders": "I miei ordini",
+    "admin": "Admin",
+    "language": "Lingua",
+    "menu": "Apri menu",
+    "menuTitle": "Menu",
+    "closeMenu": "Chiudi menu",
+    "contact": "Contatti",
+    "skip": "Vai al contenuto"
+  },
+  "footer": {
+    "tagline": "Bevande e forniture, consegnate a casa tua.",
+    "links": "Link rapidi",
+    "imageCredits": "Crediti immagini",
+    "rights": "Tutti i diritti riservati."
+  },
+  "support": {
+    "title": "Assistenza",
+    "faqLink": "FAQ",
+    "contactUs": "Contattaci",
+    "privacyLink": "Informativa sulla privacy",
+    "termsLink": "Termini e condizioni",
+    "close": "Chiudi i dati di contatto",
+    "contactPlaceholder": "Questi dati di esempio sono solo segnaposto. I link di contatto saranno aggiunti quando saranno disponibili i dati ufficiali.",
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "location": "Indirizzo"
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "description": "Risposte su ordini, conferma della consegna, pagamenti e acquisti su checko.al.",
+      "intro": "Informazioni utili su ordini, consegne e collaborazioni con noi.",
+      "q1": {
+        "question": "Cosa succede dopo aver effettuato un ordine?",
+        "answer": "Riceviamo il tuo ordine e ti contattiamo telefonicamente al numero che hai indicato. Durante la chiamata verifichiamo se possiamo evadere l’ordine e concordiamo con te un giorno e un orario di consegna adatti. Assicurati che il numero di telefono sia corretto e raggiungibile."
+      },
+      "q2": {
+        "question": "Il giorno e l’orario di consegna vengono confermati automaticamente?",
+        "answer": "No. L’invio di un ordine non prenota automaticamente una fascia di consegna. Dopo l’invio ti chiameremo per discutere e confermare il giorno e l’orario. La disponibilità dipende dalla tua zona e dai prodotti ordinati."
+      },
+      "q3": {
+        "question": "Collaborate con aziende e distributori privati?",
+        "answer": "Sì. Desideriamo supportare attività come bar, ristoranti, hotel, negozi e altri acquirenti professionali, oltre ai distributori privati. Contattaci per forniture regolari, quantità maggiori o richieste di prodotti. Discuteremo insieme disponibilità e condizioni applicabili."
+      },
+      "q4": {
+        "question": "Come posso pagare?",
+        "answer": "Al momento il checkout prevede il pagamento in contanti alla consegna. Possiamo verificare con te i dettagli dell’ordine e del pagamento durante la chiamata di conferma."
+      },
+      "q5": {
+        "question": "Posso modificare o annullare un ordine?",
+        "answer": "Avvisaci il prima possibile rispondendo alla chiamata di conferma o inviando un messaggio tramite la pagina Contatti. Faremo il possibile per aiutarti, ma le modifiche o l’annullamento potrebbero non essere possibili una volta che l’ordine è stato preparato o spedito."
+      },
+      "q6": {
+        "question": "Dove e quando effettuate le consegne?",
+        "answer": "La disponibilità e gli orari di consegna dipendono dalla destinazione e dall’organizzazione del momento. Durante la chiamata di conferma discuteremo il tuo indirizzo e un giorno e orario di consegna disponibili."
+      },
+      "q7": {
+        "question": "È necessario avere un account per ordinare?",
+        "answer": "Puoi effettuare un ordine usando le opzioni di checkout mostrate sul sito, incluso il checkout ospite quando disponibile. Con un account puoi gestire il profilo e visualizzare gli ordini associati."
+      },
+      "q8": {
+        "question": "Tutti i prodotti elencati sono disponibili? Ci sono limiti di età?",
+        "answer": "La disponibilità dei prodotti può cambiare, quindi verifichiamo l’ordine prima di confermare la consegna. Alcuni prodotti, comprese le bevande alcoliche, possono essere venduti solo a persone che soddisfano i requisiti di età e le altre condizioni previste nel luogo di vendita e consegna. Potremmo chiederti una prova dei requisiti."
+      }
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "intro": "Questa informativa spiega come checko.al utilizza i dati personali quando navighi nel negozio, effettui un ordine, crei un account o ci contatti.",
+      "updated": "Ultimo aggiornamento: 7 dicembre 2026",
+      "summaryEyebrow": "Riepilogo privacy",
+      "summaryTitle": "Cosa copre questa informativa",
+      "summaryBody": "Questa pagina spiega quali dati dei clienti raccogliamo, perché sono necessari e come vengono utilizzati per ordini, comunicazioni e servizio.",
+      "fact1Label": "Uso dei dati",
+      "fact1Value": "Supporto ordini",
+      "fact2Label": "Impegno privacy",
+      "fact2Value": "Nessuna vendita",
+      "fact3Label": "Il tuo controllo",
+      "fact3Value": "Diritto di accesso",
+      "h1": {
+        "title": "Raccogliamo ciò che serve",
+        "body": "Utilizziamo i dati per gestire account, ordini e coordinare consegne e assistenza."
+      },
+      "h2": {
+        "title": "Non vendiamo dati personali",
+        "body": "Condividiamo i dati solo quando necessario per gestire il negozio, evadere ordini o rispettare obblighi di legge."
+      },
+      "h3": {
+        "title": "Mantieni il controllo",
+        "body": "In base alla legge applicabile, puoi chiedere accesso, rettifica o cancellazione dei tuoi dati."
+      },
+      "s1": {
+        "title": "Dati che raccogliamo",
+        "body": "A seconda di come utilizzi il sito, potremmo trattare nome, indirizzo email, numero di telefono, indirizzo di consegna, città, articoli e cronologia degli ordini, dati dell’account e informazioni inserite nelle note dell’ordine o nei messaggi. Potremmo inoltre trattare dati tecnici e di sicurezza di base per gestire e proteggere il sito."
+      },
+      "s2": {
+        "title": "Come utilizziamo i dati",
+        "body": "Utilizziamo i dati per creare e gestire account, ricevere ed evadere ordini, chiamarti per confermare la disponibilità e organizzare la consegna, fornire assistenza, rispondere ai messaggi, proteggere il sito e adempiere agli obblighi di legge applicabili."
+      },
+      "s3": {
+        "title": "Memorizzazione nel browser e tecnologie essenziali",
+        "body": "Il sito può utilizzare la memorizzazione essenziale del browser o tecnologie simili per conservare il carrello, mantenere le sessioni di accesso, proteggere i moduli e fornire le funzioni principali. Bloccare queste tecnologie potrebbe impedire il funzionamento di alcune funzioni. Questa informativa non afferma che vengano utilizzate tecnologie facoltative di analisi o pubblicità."
+      },
+      "s4": {
+        "title": "Quando condividiamo i dati",
+        "body": "Possiamo condividere solo i dati necessari con i fornitori di servizi che ci aiutano a gestire il negozio, ad esempio hosting, email e assistenza per ordini o consegne. Possiamo inoltre comunicare dati quando richiesto dalla legge, per proteggere le persone o il servizio, oppure per rispondere a una richiesta legittima. Non vendiamo dati personali."
+      },
+      "s5": {
+        "title": "Conservazione e sicurezza",
+        "body": "Conserviamo i dati per il tempo ragionevolmente necessario a fornire il servizio, gestire ordini e account, risolvere controversie, mantenere la sicurezza e rispettare gli obblighi di legge applicabili. Adottiamo misure di protezione ragionevoli, ma nessuna trasmissione o sistema di archiviazione online può essere garantito completamente sicuro."
+      },
+      "s6": {
+        "title": "Le tue scelte e i tuoi diritti",
+        "body": "A seconda della legge applicabile, potresti avere il diritto di chiedere accesso, rettifica, cancellazione o una copia dei tuoi dati personali, oppure opporti o limitare determinati trattamenti. Puoi anche aggiornare i dati dell’account tramite gli strumenti disponibili. Per una richiesta relativa alla privacy, utilizza la pagina Contatti e fornisci informazioni sufficienti per permetterci di risponderti."
+      },
+      "s7": {
+        "title": "Minori, modifiche e contatti",
+        "body": "Il negozio non è destinato a consentire ai minori di effettuare ordini. I prodotti soggetti a limiti di età possono essere acquistati solo da persone legalmente autorizzate. Potremmo aggiornare questa informativa in caso di modifiche al servizio o ai requisiti di legge; la versione più recente sarà pubblicata su questa pagina. Per domande o richieste sulla privacy, visita la pagina Contatti."
+      }
+    },
+    "terms": {
+      "title": "Termini e condizioni",
+      "intro": "Questi termini si applicano quando navighi o utilizzi il negozio online checko.al. Leggili prima di effettuare un ordine.",
+      "updated": "Ultimo aggiornamento: 7 dicembre 2026",
+      "summaryEyebrow": "Riepilogo dei termini",
+      "summaryTitle": "Cosa definiscono questi termini",
+      "summaryBody": "Questa pagina descrive l’uso del negozio, la gestione degli ordini e le responsabilità applicabili quando acquisti prodotti.",
+      "fact1Label": "Ambito",
+      "fact1Value": "Uso del sito",
+      "fact2Label": "Ordini",
+      "fact2Value": "Da confermare",
+      "fact3Label": "Quadro giuridico",
+      "fact3Value": "Legge applicabile",
+      "h1": {
+        "title": "L’uso del sito ha regole chiare",
+        "body": "I clienti devono utilizzare il sito nel rispetto della legge e fornire dati corretti per account e consegna."
+      },
+      "h2": {
+        "title": "Gli ordini richiedono conferma",
+        "body": "Dopo l’invio dell’ordine, verificheremo telefonicamente la disponibilità e gli accordi di consegna."
+      },
+      "h3": {
+        "title": "I diritti inderogabili restano tutelati",
+        "body": "Questi termini non escludono le tutele dei consumatori che non possono essere escluse per legge."
+      },
+      "s1": {
+        "title": "Uso del negozio",
+        "body": "Devi fornire informazioni accurate, utilizzare il sito nel rispetto della legge e non interferire con il suo funzionamento o la sua sicurezza. Sei responsabile della protezione delle credenziali del tuo account e delle attività svolte tramite l’account."
+      },
+      "s2": {
+        "title": "Prodotti e disponibilità",
+        "body": "Ci impegniamo a mantenere accurati descrizioni, immagini e prezzi dei prodotti, ma possono verificarsi errori o modifiche. I prodotti sono soggetti a disponibilità. Se un articolo non può essere fornito o cambiano dettagli importanti, ti contatteremo per discutere l’ordine prima della consegna."
+      },
+      "s3": {
+        "title": "Ordini e conferma",
+        "body": "Quando invii un ordine, fornisci un numero di telefono raggiungibile e dati di consegna accurati. Dopo l’invio ti contatteremo telefonicamente per confermare la disponibilità e concordare il giorno e l’orario di consegna. L’invio dell’ordine non conferma da solo una fascia di consegna; l’evasione dipende dalla disponibilità dei prodotti e dagli accordi confermati con te."
+      },
+      "s4": {
+        "title": "Consegna",
+        "body": "Disponibilità e tempi di consegna dipendono dalla destinazione, dalla disponibilità dei prodotti e dall’organizzazione operativa. Devi fornire un indirizzo completo ed essere disponibile a ricevere l’ordine all’orario concordato. Ti contatteremo se fosse necessario modificare gli accordi."
+      },
+      "s5": {
+        "title": "Prezzi e pagamento",
+        "body": "All’ordine si applicano i prezzi e il metodo di pagamento mostrati al checkout, previa conferma e correzione di eventuali errori evidenti prima dell’evasione. Attualmente il checkout prevede il pagamento in contanti alla consegna. Eventuali costi di consegna o altri importi specifici dell’ordine ti saranno mostrati o comunicati prima della finalizzazione."
+      },
+      "s6": {
+        "title": "Modifiche, annullamenti e prodotti soggetti a restrizioni",
+        "body": "Se desideri modificare o annullare un ordine, contattaci il prima possibile tramite la pagina Contatti o durante la chiamata di conferma. La modifica o l’annullamento potrebbero non essere possibili dopo la preparazione o la spedizione. I prodotti soggetti a limiti legali di età o ad altre restrizioni possono essere acquistati solo da clienti idonei; potremmo chiederti una prova. Devi rispettare tutte le leggi applicabili."
+      },
+      "s7": {
+        "title": "Richieste di aziende e distributori",
+        "body": "Aziende e distributori privati possono contattarci per discutere ordini di quantità maggiori, forniture ricorrenti o richieste di prodotti. Disponibilità, prezzi, consegna ed eventuali condizioni commerciali separate devono essere concordati con noi; un ordine sul sito non crea di per sé un accordo all’ingrosso o di distribuzione."
+      },
+      "s8": {
+        "title": "Disponibilità del servizio, responsabilità e diritti previsti dalla legge",
+        "body": "Possiamo aggiornare o sospendere temporaneamente parti del sito per manutenzione, sicurezza o motivi operativi. Nulla in questi termini esclude i diritti dei consumatori o altre tutele che non possono essere escluse per legge. Questi termini sono soggetti alle norme inderogabili applicabili al tuo acquisto. Per domande o segnalazioni, utilizza la pagina Contatti."
+      }
+    }
+  },
+  "imageCredits": {
+    "title": "Crediti delle immagini dei prodotti",
+    "intro": "Queste foto dei prodotti sono utilizzate secondo le licenze indicate. Sono state convertite in WebP per un caricamento più rapido; le copie modificate CC BY-SA sono condivise con la stessa licenza. Le pagine delle fonti rimandano agli originali.",
+    "work": "Foto",
+    "author": "Autore",
+    "license": "Licenza"
+  },
+  "contact": {
+    "title": "Contattaci",
+    "intro": "Domande o richieste speciali? Inviaci un messaggio e ti risponderemo via email.",
+    "pageLink": "Visita la pagina dei contatti",
+    "pageTitle": "Chi siamo e contatti",
+    "pageDescription": "Scopri {site}, cosa offriamo e come trovarci e contattarci.",
+    "pageIntro": "Il tuo negozio locale di bevande e articoli di uso quotidiano, con ordini online semplici e consegna comoda.",
+    "brandsTitle": "I marchi con cui collaboriamo",
+    "brandsIntro": "Scopri i marchi disponibili nel nostro negozio.",
+    "brandsEmpty": "L’elenco dei marchi è in aggiornamento.",
+    "partnerTitle": "Ti interessa collaborare con noi?",
+    "partnerText": "Se il tuo marchio o la tua attività desidera collaborare con noi, inviaci un messaggio tramite il modulo di contatto qui sotto.",
+    "messageUs": "Inviaci un messaggio",
+    "storyTitle": "La nostra storia",
+    "storyText": "{site} è un negozio online locale nato da un’idea semplice: acquistare bevande e articoli di uso quotidiano dovrebbe essere facile. Riuniamo marchi affidabili, ordini online intuitivi e consegne puntuali, con pagamento alla consegna per una maggiore comodità. Cresciamo insieme alla nostra comunità, puntando su un servizio disponibile, una selezione curata e un’esperienza piacevole dalla ricerca alla consegna.",
+    "locationTitle": "Dove siamo",
+    "locationAddress": "Rruga Ali Demi",
+    "locationCity": "Tirana, Albania",
+    "viewMap": "Apri la mappa",
+    "phoneLabel": "Chiamaci",
+    "phone": "+355 69 123 4567",
+    "emailLabel": "Scrivici",
+    "publicEmail": "checko-al@gmail.com",
+    "name": "Il tuo nome",
+    "email": "La tua email",
+    "message": "Messaggio",
+    "send": "Invia messaggio",
+    "sending": "Invio…",
+    "sent": "Grazie, abbiamo ricevuto il tuo messaggio. Il team del negozio ti risponderà all’indirizzo email che hai fornito."
+  },
+  "pwa": {
+    "install": "Installa l’app",
+    "iosHelp": "Su iPhone/iPad: tocca il pulsante Condividi, poi “Aggiungi alla schermata Home”."
+  },
+  "home": {
+    "heroKicker": "Bevande e forniture, consegnate",
+    "heroTitle": "Tutto ciò che serve per bere, servire e gustare.",
+    "heroText": "Distillati, succhi, bibite, birra, acqua e forniture. Ordina online e paga in contanti alla consegna.",
+    "shopNow": "Acquista ora",
+    "seeDeals": "Vedi le offerte",
+    "brandsTitle": "Acquista per marca",
+    "brandsSub": "Marchi affidabili, un unico checkout semplice.",
+    "brandProducts": "{count, plural, one {# prodotto} other {# prodotti}}",
+    "brandsPrev": "Marchi precedenti",
+    "brandsNext": "Marchi successivi",
+    "weeklyDeals": "Offerte della settimana",
+    "weeklyDealsSub": "Offerte selezionate, aggiornate ogni settimana.",
+    "viewAll": "Vedi tutto",
+    "offerTitle": "Cosa offriamo",
+    "offer1Title": "Consegna veloce",
+    "offer1Text": "Gli ordini vengono confermati in fretta e portati direttamente a casa tua.",
+    "offer2Title": "Paga alla consegna",
+    "offer2Text": "Nessuna carta necessaria. Paga in contanti quando arriva l’ordine.",
+    "offer3Title": "Marchi affidabili",
+    "offer3Text": "Un’ampia scelta di distillati, bevande e forniture dei marchi che conosci."
+  },
+  "shop": {
+    "title": "Tutti i prodotti",
+    "metaDescription": "Sfoglia distillati, bibite, birre, acqua e forniture. Consegna rapida, pagamento alla consegna.",
+    "categoryDescription": "Acquista {name} online. Pagamento alla consegna.",
+    "weeklyDeals": "Offerte della settimana",
+    "weeklyDealsIntro": "Offerte speciali, presentate separatamente dall’elenco completo dei prodotti.",
+    "home": "Home",
+    "search": "Cerca",
+    "category": "Categoria",
+    "brand": "Marca",
+    "sort": "Ordina per",
+    "all": "Tutti",
+    "sortNewest": "Più recenti",
+    "sortPriceAsc": "Prezzo: dal più basso",
+    "sortPriceDesc": "Prezzo: dal più alto",
+    "sortName": "Nome A–Z",
+    "onlyDeals": "Solo offerte della settimana",
+    "onlyInStock": "Solo disponibili",
+    "apply": "Applica",
+    "reset": "Reimposta",
+    "results": "{count, plural, one {# prodotto} other {# prodotti}}",
+    "categories": "Categorie",
+    "brands": "Marche",
+    "allCategories": "Tutte le categorie",
+    "allBrands": "Tutte le marche",
+    "filters": "Filtri",
+    "clear": "Rimuovi filtri",
+    "searchPlaceholder": "Cerca per prodotto o marca…",
+    "clearSearch": "Cancella ricerca",
+    "searchButton": "Cerca",
+    "noResults": "Nessun prodotto trovato. Prova altri filtri."
+  },
+  "product": {
+    "weeklyDeal": "Offerta settimanale",
+    "outOfStock": "Esaurito",
+    "addToCart": "Aggiungi al carrello",
+    "quantity": "Quantità",
+    "maxReached": "Hai già nel carrello la quantità massima disponibile ({max}).",
+    "addedToCart": "Aggiunti {quantity} × {title} al carrello",
+    "viewCart": "Vai al carrello",
+    "inStock": "Disponibile",
+    "lowStock": "Solo {count} rimasti",
+    "details": "Dettagli",
+    "close": "Chiudi",
+    "related": "Potrebbe interessarti anche"
+  },
+  "cart": {
+    "title": "Il tuo carrello",
+    "itemsInCart": "{count, plural, one {# articolo} other {# articoli}}",
+    "close": "Chiudi il carrello",
+    "empty": "Il tuo carrello è vuoto.",
+    "continueShopping": "Continua gli acquisti",
+    "unavailable": "Non più disponibile. Rimuovilo.",
+    "cartLoadError": "Al momento non è possibile verificare gli articoli nel carrello.",
+    "retry": "Riprova",
+    "maxStock": "Max. {max} disponibili",
+    "remove": "Rimuovi",
+    "summary": "Riepilogo ordine",
+    "total": "Totale",
+    "codNote": "Pagamento: in contanti alla consegna. I prezzi finali vengono confermati quando effettui l’ordine.",
+    "fixItems": "Rimuovi gli articoli non disponibili per continuare.",
+    "checkout": "Vai alla cassa",
+    "clearBasket": "Svuota il carrello",
+    "loginRequired": "Il carrello è salvato su questo dispositivo. Accedi o registrati per effettuare l’ordine.",
+    "login": "Accedi per ordinare",
+    "register": "Crea un account"
+  },
+  "checkout": {
+    "title": "Cassa",
+    "backToProducts": "Torna ai prodotti",
+    "chooseCheckout": "Accedi o crea un account, oppure continua come ospite.",
+    "loginOrRegister": "Accedi / Registrati",
+    "continueAsGuest": "Continua come ospite",
+    "details": "Dati di consegna",
+    "fullName": "Nome completo",
+    "email": "Indirizzo email",
+    "phone": "Numero di telefono",
+    "address": "Indirizzo",
+    "city": "Città",
+    "notes": "Note (facoltative)",
+    "notesHint": "Es. piano, codice del portone, orario preferito.",
+    "saveDetails": "Salva questi dati nel profilo per la prossima volta",
+    "summary": "Il tuo ordine",
+    "payment": "Pagamento",
+    "cod": "Contanti alla consegna",
+    "placeOrder": "Conferma ordine",
+    "placing": "Invio ordine…",
+    "placedToast": "Ordine effettuato con successo. Grazie!",
+    "redirecting": "Ordine effettuato. Reindirizzamento…",
+    "guestPlaced": "Ordine {orderNumber} effettuato con successo!",
+    "guestPlacedDetails": "Grazie per il tuo ordine. Useremo l’indirizzo email fornito se avremo bisogno di contattarti."
+  },
+  "orders": {
+    "title": "I miei ordini",
+    "empty": "Non hai ancora ordini.",
+    "shop": "Inizia a comprare",
+    "continueShopping": "Continua gli acquisti",
+    "items": "{count, plural, one {# articolo} other {# articoli}}",
+    "placedTitle": "Ordine effettuato con successo!",
+    "placedText": "Il tuo ordine è confermato. Puoi consultarlo e seguirne lo stato qui sotto. Il pagamento è in contanti alla consegna.",
+    "cancelled": "Il tuo ordine è stato annullato.",
+    "total": "Totale",
+    "delivery": "Consegna",
+    "notes": "Note",
+    "payment": "Pagamento",
+    "cod": "Contanti alla consegna",
+    "payment_pending": "Da pagare alla consegna",
+    "payment_collected": "Pagato",
+    "payment_void": "Annullato",
+    "cancel": "Annulla ordine",
+    "cancelRequest": "Richiedi l’annullamento",
+    "cancelConfirm": "Inviare una richiesta di annullamento all’amministratore del negozio?",
+    "cancelHint": "Puoi richiedere l’annullamento mentre l’ordine è in attesa. Sarà annullato solo dopo l’approvazione dell’amministratore.",
+    "cancellation_pending": "Richiesta di annullamento in attesa di revisione da parte dell’amministratore.",
+    "cancellation_approved": "Richiesta di annullamento approvata. L’ordine è stato annullato.",
+    "cancellation_denied": "Richiesta di annullamento rifiutata. L’ordine è ancora attivo. Puoi inviare un’altra richiesta mentre è in attesa."
+  },
+  "status": {
+    "pending": "In attesa",
+    "confirmed": "Confermato",
+    "delivered": "Consegnato",
+    "cancelled": "Annullato"
+  },
+  "profile": {
+    "title": "Il mio profilo",
+    "details": "Dati personali e di consegna",
+    "detailsHint": "Questi dati vengono compilati automaticamente alla cassa.",
+    "saved": "Salvato.",
+    "email": "Email",
+    "name": "Nome account",
+    "fullName": "Nome completo per la consegna",
+    "phone": "Numero di telefono",
+    "address": "Indirizzo",
+    "city": "Città",
+    "save": "Salva modifiche",
+    "saving": "Salvataggio…",
+    "password": "Cambia password",
+    "passwordVerificationHint": "Invia un codice di verifica all’email del tuo account prima di cambiare la password. Il codice scade dopo 10 minuti.",
+    "passwordChanged": "Password cambiata. Gli altri dispositivi sono stati disconnessi.",
+    "verificationCodeSent": "Un codice di verifica è stato inviato all’email del tuo account.",
+    "sendVerificationCode": "Invia codice di verifica email",
+    "sendingCode": "Invio codice…",
+    "currentPassword": "Password attuale",
+    "newPassword": "Nuova password",
+    "confirmPassword": "Inserisci di nuovo la nuova password",
+    "passwordHint": "Almeno 10 caratteri, con lettere e numeri.",
+    "changePassword": "Cambia password"
+  },
+  "auth": {
+    "loginTitle": "Accedi",
+    "registerTitle": "Crea il tuo account",
+    "registerHint": "Bastano nome, email e password. I dati di consegna si possono aggiungere dopo.",
+    "forgotTitle": "Hai dimenticato la password?",
+    "forgotHint": "Inserisci la tua email e ti invieremo un codice di verifica per reimpostare la password.",
+    "forgotSent": "Se esiste un account con quell’email, abbiamo inviato un codice di verifica. Controlla la posta.",
+    "resetTitle": "Scegli una nuova password",
+    "resetInvalid": "Questo link non è valido o è scaduto.",
+    "requestNew": "Richiedi un nuovo link",
+    "resetSubmit": "Salva nuova password",
+    "resetDone": "Password aggiornata. Ora puoi accedere.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Nome",
+    "newPassword": "Nuova password",
+    "confirmPassword": "Inserisci di nuovo la nuova password",
+    "passwordHint": "Almeno 10 caratteri, con lettere e numeri.",
+    "login": "Accedi",
+    "register": "Crea account",
+    "signingIn": "Accesso…",
+    "creating": "Creazione…",
+    "sending": "Invio…",
+    "saving": "Salvataggio…",
+    "sendLink": "Invia codice di verifica",
+    "verificationCode": "Codice di verifica email",
+    "resendCode": "Invia di nuovo il codice di verifica",
+    "showPassword": "Mostra password",
+    "hidePassword": "Nascondi password",
+    "forgot": "Password dimenticata?",
+    "noAccount": "Non hai un account? Registrati",
+    "haveAccount": "Hai già un account? Accedi",
+    "backToLogin": "Torna all’accesso"
+  },
+  "reviews": {
+    "title": "Recensioni dei clienti",
+    "metaDescription": "Leggi cosa dicono i nostri clienti del negozio.",
+    "count": "{count, plural, one {# recensione} other {# recensioni}}",
+    "editYours": "Modifica la tua recensione",
+    "leave": "Lascia una recensione",
+    "optional": "Facoltativo. Dicci cosa pensi del sito e del servizio.",
+    "loginToReview": "Accedi per lasciare una recensione",
+    "rating": "Valutazione",
+    "comment": "Il tuo commento",
+    "submit": "Invia recensione",
+    "sending": "Invio…",
+    "thanks": "Grazie per la tua recensione!",
+    "none": "Ancora nessuna recensione. Sii il primo!"
+  },
+  "errors": {
+    "login_required": "Accedi per continuare.",
+    "rate_limited": "Troppi tentativi. Attendi qualche minuto e riprova.",
+    "contact_rate_limited": "Hai raggiunto il limite di 2 messaggi ogni 24 ore per questo indirizzo email. Riprova più tardi.",
+    "invalid_credentials": "Email o password non corretti.",
+    "email_unavailable": "L’email per reimpostare la password non è configurata. Contatta il negozio per ricevere assistenza.",
+    "email_send_failed": "Non è stato possibile inviare l’email di verifica. Riprova più tardi o contatta il negozio.",
+    "cancellation_request_pending": "Una richiesta di annullamento è già in attesa di revisione.",
+    "cancellation_request_closed": "Questa richiesta di annullamento è già stata esaminata.",
+    "reset_invalid": "Il codice di verifica non è corretto o è scaduto. Richiedi un nuovo codice e riprova.",
+    "cart_empty": "Il tuo carrello è vuoto.",
+    "cart_too_large": "Il carrello contiene troppi articoli diversi.",
+    "insufficient_stock": "Scorte insufficienti per: {items}. Riduci la quantità nel carrello.",
+    "product_unavailable": "Uno dei prodotti non è più disponibile. Controlla il carrello.",
+    "quantity_limit": "È stata superata la quantità massima per prodotto.",
+    "order_not_cancellable": "Questo ordine non può più essere annullato. Contattaci.",
+    "not_found": "Non trovato.",
+    "forbidden": "Non hai i permessi per farlo.",
+    "invalid_transition": "Questo cambio di stato non è consentito.",
+    "stock_negative": "Le scorte non possono scendere sotto zero.",
+    "brand_or_category_missing": "La marca o la categoria selezionata non esiste più.",
+    "unexpected": "Qualcosa è andato storto. Riprova."
+  },
+  "validation": {
+    "required": "Campo obbligatorio.",
+    "too_long": "Il testo è troppo lungo.",
+    "email_invalid": "Inserisci un indirizzo email valido.",
+    "email_taken": "Esiste già un account con questa email.",
+    "password_short": "Usa almeno 10 caratteri.",
+    "password_long": "La password è troppo lunga (max 128).",
+    "password_weak": "Includi almeno una lettera e un numero.",
+    "password_wrong": "La password attuale non è corretta.",
+    "password_same": "Scegli una password diversa da quella attuale.",
+    "password_mismatch": "Le password non coincidono. Inserisci la stessa password in entrambi i campi.",
+    "verification_code_invalid": "Inserisci il codice di verifica a 6 cifre ricevuto via email.",
+    "phone_invalid": "Inserisci un numero di telefono valido.",
+    "number_invalid": "Inserisci un numero valido.",
+    "quantity_invalid": "Inserisci un numero intero.",
+    "price_invalid": "Inserisci un prezzo valido, es. 2.50.",
+    "rating_invalid": "Scegli una valutazione da 1 a 5.",
+    "image_invalid": "Questa immagine non è consentita.",
+    "name_taken": "Questo nome è già in uso.",
+    "cart_empty": "Il tuo carrello è vuoto.",
+    "cart_too_large": "Il carrello contiene troppi articoli diversi.",
+    "message_short": "Scrivi almeno 10 caratteri.",
+    "invalid": "Valore non valido."
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "body": "La pagina che cerchi non esiste o è stata spostata.",
+    "home": "Vai alla home",
+    "shop": "Sfoglia i prodotti"
+  },
+  "errorPage": {
+    "title": "Qualcosa è andato storto",
+    "body": "Si è verificato un errore imprevisto. Riprova.",
+    "retry": "Riprova",
+    "home": "Vai alla home"
+  }
+}

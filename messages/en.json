@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "title": "{site} – Drinks & supplies online",
+    "description": "Order spirits, soft drinks, beer, water and bar supplies online. Pay cash on delivery.",
+    "productDescription": "Buy {title} by {brand} online. {category} delivered to your door, pay cash on delivery."
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "deals": "Weekly deals",
+    "reviews": "Reviews",
+    "search": "Search products…",
+    "clearSearch": "Clear search",
+    "searching": "Searching…",
+    "searchError": "Search suggestions are unavailable right now.",
+    "noSearchMatches": "No matching products, brands, or categories.",
+    "productMatches": "Products",
+    "brandMatches": "Brands",
+    "categoryMatches": "Categories",
+    "cart": "Cart",
+    "login": "Log in",
+    "register": "Sign up",
+    "logout": "Log out",
+    "profile": "Profile",
+    "orders": "My orders",
+    "admin": "Admin",
+    "language": "Language",
+    "menu": "Open menu",
+    "menuTitle": "Menu",
+    "closeMenu": "Close menu",
+    "contact": "Contact",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "tagline": "Drinks and supplies, delivered to your door.",
+    "links": "Quick links",
+    "imageCredits": "Image credits",
+    "rights": "All rights reserved."
+  },
+  "support": {
+    "title": "Support",
+    "faqLink": "FAQ",
+    "contactUs": "Contact us",
+    "privacyLink": "Privacy policy",
+    "termsLink": "Terms and conditions",
+    "close": "Close contact details",
+    "contactPlaceholder": "These sample contact details are placeholders only. Contact links will be added when official details are available.",
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "location": "Location"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Answers about placing an order, delivery confirmation, payment, and shopping with checko.al.",
+      "intro": "Helpful information about ordering, delivery, and working with us.",
+      "q1": {
+        "question": "What happens after I place an order?",
+        "answer": "We receive your order and contact you by phone using the number you provided. During the call, we confirm that the order can be fulfilled and agree on a suitable delivery day and time with you. Please make sure your phone number is correct and available."
+      },
+      "q2": {
+        "question": "Is my delivery day and time confirmed automatically?",
+        "answer": "No. Submitting an order does not automatically reserve a delivery slot. We will call you after the order is placed to discuss and confirm the delivery day and time. The schedule depends on your location and order availability."
+      },
+      "q3": {
+        "question": "Do you work with businesses and private distributors?",
+        "answer": "Yes. We aim to support businesses such as bars, restaurants, hotels, shops, and other professional buyers, as well as private distributors. Contact us about regular supply, larger quantities, or product requests. We will discuss availability and any applicable terms with you."
+      },
+      "q4": {
+        "question": "How can I pay?",
+        "answer": "The checkout currently offers cash on delivery. The order and payment details can be reviewed with you during the confirmation call."
+      },
+      "q5": {
+        "question": "Can I change or cancel an order?",
+        "answer": "Please tell us as soon as possible by replying to our confirmation call or sending a message through the contact page. We will do our best to help, but changes or cancellations may not be possible once an order has been prepared or dispatched."
+      },
+      "q6": {
+        "question": "Where and when do you deliver?",
+        "answer": "Delivery availability and timing depend on the destination and current arrangements. We will discuss your address and an available delivery day and time when we call to confirm your order."
+      },
+      "q7": {
+        "question": "Do I need an account to order?",
+        "answer": "You can place an order using the checkout options shown on the site, including guest checkout where available. Creating an account lets you manage your profile and view orders associated with that account."
+      },
+      "q8": {
+        "question": "Are all listed products available, and are there age restrictions?",
+        "answer": "Product availability can change, so we verify the order before confirming delivery. Some products, including alcoholic drinks, may only be sold to people who meet the legal age and other requirements that apply where the sale and delivery take place. We may ask for proof of eligibility."
+      }
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "This policy explains how checko.al uses personal information when you browse the shop, place an order, create an account, or contact us.",
+      "updated": "Last updated: 7 December 2026",
+      "summaryEyebrow": "Privacy summary",
+      "summaryTitle": "What this policy covers",
+      "summaryBody": "This page explains what customer information is collected, why it is needed, and how it supports orders, communication, and the service.",
+      "fact1Label": "Data use",
+      "fact1Value": "Order support",
+      "fact2Label": "Privacy focus",
+      "fact2Value": "No resale",
+      "fact3Label": "Your control",
+      "fact3Value": "Access rights",
+      "h1": {
+        "title": "We collect what is needed",
+        "body": "Information is used to manage accounts, process orders, and coordinate delivery and support."
+      },
+      "h2": {
+        "title": "We do not sell personal data",
+        "body": "Information is shared only when needed to operate the shop, fulfil orders, or meet legal requirements."
+      },
+      "h3": {
+        "title": "You retain control",
+        "body": "Depending on applicable law, you can request access, correction, or deletion of your information."
+      },
+      "s1": {
+        "title": "Information we collect",
+        "body": "Depending on how you use the site, we may process your name, email address, phone number, delivery address, city, order items and history, account details, and information you include in order notes or messages. Basic technical and security information may also be processed to operate and protect the site."
+      },
+      "s2": {
+        "title": "How we use information",
+        "body": "We use information to create and manage accounts, receive and fulfil orders, call you to confirm order availability and delivery arrangements, provide customer support, respond to messages, maintain site security, and meet applicable legal obligations."
+      },
+      "s3": {
+        "title": "Browser storage and essential technologies",
+        "body": "The site may use essential browser storage or similar technologies to keep the shopping cart, maintain sign-in sessions, protect forms, and provide core site functions. Blocking these technologies may prevent some features from working. This policy does not claim that optional analytics or advertising technologies are in use."
+      },
+      "s4": {
+        "title": "When information is shared",
+        "body": "We may share only the information needed with service providers that help operate the shop, such as hosting, email, and order or delivery support providers. We may also disclose information when required by law, to protect people or the service, or to address a legitimate legal request. We do not sell personal information."
+      },
+      "s5": {
+        "title": "Retention and security",
+        "body": "We keep information for as long as reasonably necessary to provide the service, manage orders and accounts, resolve disputes, maintain security, and meet applicable legal requirements. We use reasonable safeguards, but no internet transmission or storage system can be guaranteed completely secure."
+      },
+      "s6": {
+        "title": "Your choices and rights",
+        "body": "Depending on the law that applies to you, you may be able to request access to, correction of, deletion of, or a copy of your personal information, or object to or restrict certain processing. You can also update account details where account tools are available. To make a privacy request, use the contact page and include enough detail for us to respond."
+      },
+      "s7": {
+        "title": "Children, changes, and contact",
+        "body": "The shop is not intended for children to place orders. Products subject to age restrictions must only be purchased by people legally eligible to do so. We may update this policy as the service or legal requirements change; the latest version will appear on this page. For questions or privacy requests, visit the Contact page."
+      }
+    },
+    "terms": {
+      "title": "Terms and conditions",
+      "intro": "These terms apply when you browse or use the checko.al online shop. Please read them before placing an order.",
+      "updated": "Last updated: 7 December 2026",
+      "summaryEyebrow": "Terms summary",
+      "summaryTitle": "What these terms define",
+      "summaryBody": "This page outlines how the shop may be used, how orders are handled, and the responsibilities that apply when you purchase products.",
+      "fact1Label": "Coverage",
+      "fact1Value": "Site usage",
+      "fact2Label": "Orders",
+      "fact2Value": "Subject to review",
+      "fact3Label": "Legal framework",
+      "fact3Value": "Applicable law",
+      "h1": {
+        "title": "Website use has clear boundaries",
+        "body": "Customers must use the site lawfully and provide accurate account and delivery information."
+      },
+      "h2": {
+        "title": "Orders remain subject to confirmation",
+        "body": "Availability and delivery arrangements are checked with you by phone after an order is placed."
+      },
+      "h3": {
+        "title": "Mandatory rights remain protected",
+        "body": "Nothing in these terms removes consumer protections that cannot legally be excluded."
+      },
+      "s1": {
+        "title": "Using the shop",
+        "body": "You must provide accurate information, use the site lawfully, and not interfere with its operation or security. You are responsible for keeping your account sign-in details secure and for activity carried out through your account."
+      },
+      "s2": {
+        "title": "Products and availability",
+        "body": "We work to keep product descriptions, images, and prices accurate, but errors or changes may occur. Products are subject to availability. If an item cannot be supplied or important details change, we will contact you to discuss the order before delivery."
+      },
+      "s3": {
+        "title": "Orders and confirmation",
+        "body": "When you submit an order, please provide a reachable phone number and accurate delivery details. After submission, we will contact you by phone to confirm availability and agree on the delivery day and time. An order submission alone does not confirm a delivery slot; fulfilment is subject to product availability and the arrangements confirmed with you."
+      },
+      "s4": {
+        "title": "Delivery",
+        "body": "Delivery timing and availability depend on the destination, product availability, and operational arrangements. You must provide a complete address and be available to receive the order at the agreed time. We will contact you if arrangements need to change."
+      },
+      "s5": {
+        "title": "Prices and payment",
+        "body": "Prices and the payment method shown at checkout apply to the order, subject to confirmation and correction of obvious errors before fulfilment. The checkout currently offers cash on delivery. Any delivery charge or other order-specific amount will be shown or discussed with you before the order is finalised."
+      },
+      "s6": {
+        "title": "Changes, cancellation, and restricted products",
+        "body": "If you need to change or cancel an order, contact us as soon as possible through the Contact page or during the confirmation call. A change or cancellation may not be possible after preparation or dispatch. Products subject to legal age or other restrictions may only be purchased by eligible customers, and we may request proof of eligibility. You must comply with all applicable laws."
+      },
+      "s7": {
+        "title": "Business and distributor enquiries",
+        "body": "Businesses and private distributors may contact us to discuss larger orders, recurring supply, or product enquiries. Availability, pricing, delivery, and any separate business terms must be agreed with us; a website order does not by itself establish a wholesale or distribution arrangement."
+      },
+      "s8": {
+        "title": "Service availability, liability, and legal rights",
+        "body": "We may update or temporarily suspend parts of the site for maintenance, security, or operational reasons. Nothing in these terms excludes consumer rights or other protections that cannot lawfully be excluded. These terms are subject to the mandatory laws that apply to your purchase. If you have a question or concern, please use the Contact page."
+      }
+    }
+  },
+  "imageCredits": {
+    "title": "Product image credits",
+    "intro": "These product photos are licensed as shown. They were converted to WebP for faster loading; modified CC BY-SA copies are shared under the same license. Source pages link to the originals.",
+    "work": "Photo",
+    "author": "Author",
+    "license": "License"
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Questions or special requests? Send us a message and we will reply by email.",
+    "pageLink": "Visit our contact page",
+    "pageTitle": "About us & contact",
+    "pageDescription": "Learn about {site}, what we offer, and how to find and contact us.",
+    "pageIntro": "Your local destination for drinks and everyday supplies, with convenient delivery and simple online ordering.",
+    "brandsTitle": "Brands we work with",
+    "brandsIntro": "Explore the brands available through our shop.",
+    "brandsEmpty": "Our brand list is being updated.",
+    "partnerTitle": "Interested in working with us?",
+    "partnerText": "If your brand or business would like to collaborate, send us a message using the contact form below.",
+    "messageUs": "Send us a message",
+    "storyTitle": "Our story",
+    "storyText": "{site} is a local online shop built around a simple idea: getting the drinks and everyday supplies you need should be easy. We bring together trusted brands, straightforward online ordering, and dependable delivery, with cash on delivery for added convenience. We’re growing with our community and focused on helpful service, a carefully selected range, and a smooth experience from browsing to delivery.",
+    "locationTitle": "Find us",
+    "locationAddress": "Rruga Ali Demi",
+    "locationCity": "Tirana, Albania",
+    "viewMap": "View on map",
+    "phoneLabel": "Call us",
+    "phone": "+355 69 123 4567",
+    "emailLabel": "Email us",
+    "publicEmail": "checko-al@gmail.com",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Thanks, we received your message. The shop team will reply to the email address you provided."
+  },
+  "pwa": {
+    "install": "Install app",
+    "iosHelp": "On iPhone/iPad: tap the Share button, then “Add to Home Screen”."
+  },
+  "home": {
+    "heroKicker": "Drinks & supplies, delivered",
+    "heroTitle": "Everything you need to drink, serve and enjoy.",
+    "heroText": "Spirits, juices, soft drinks, beer, water and supplies. Order online and pay cash on delivery.",
+    "shopNow": "Shop now",
+    "seeDeals": "See weekly deals",
+    "brandsTitle": "Shop by brand",
+    "brandsSub": "Trusted names, one simple checkout.",
+    "brandProducts": "{count, plural, one {# product} other {# products}}",
+    "brandsPrev": "Previous brands",
+    "brandsNext": "Next brands",
+    "weeklyDeals": "Weekly deals",
+    "weeklyDealsSub": "Hand-picked offers, refreshed every week.",
+    "viewAll": "View all",
+    "offerTitle": "What we offer",
+    "offer1Title": "Fast delivery",
+    "offer1Text": "Orders are confirmed quickly and brought straight to your door.",
+    "offer2Title": "Pay on delivery",
+    "offer2Text": "No card needed. Pay in cash when your order arrives.",
+    "offer3Title": "Trusted brands",
+    "offer3Text": "A wide range of spirits, drinks and supplies from names you know."
+  },
+  "shop": {
+    "title": "All products",
+    "metaDescription": "Browse spirits, soft drinks, beer, water and supplies. Fast delivery, cash on delivery.",
+    "categoryDescription": "Shop {name} online. Cash on delivery.",
+    "weeklyDeals": "Weekly deals",
+    "weeklyDealsIntro": "Special offers, grouped separately from the full product list.",
+    "home": "Home",
+    "search": "Search",
+    "category": "Category",
+    "brand": "Brand",
+    "sort": "Sort by",
+    "all": "All",
+    "sortNewest": "Newest",
+    "sortPriceAsc": "Price: low to high",
+    "sortPriceDesc": "Price: high to low",
+    "sortName": "Name A–Z",
+    "onlyDeals": "Weekly deals only",
+    "onlyInStock": "In stock only",
+    "apply": "Apply",
+    "reset": "Reset",
+    "results": "{count, plural, one {# product} other {# products}}",
+    "categories": "Categories",
+    "brands": "Brands",
+    "allCategories": "All categories",
+    "allBrands": "All brands",
+    "filters": "Filters",
+    "clear": "Clear filters",
+    "searchPlaceholder": "Search by product or brand…",
+    "clearSearch": "Clear search",
+    "searchButton": "Search",
+    "noResults": "No products found. Try different filters."
+  },
+  "product": {
+    "weeklyDeal": "Weekly deal",
+    "outOfStock": "Out of stock",
+    "addToCart": "Add to cart",
+    "quantity": "Quantity",
+    "maxReached": "You already have the maximum available ({max}) in your cart.",
+    "addedToCart": "Added {quantity} × {title} to your cart",
+    "viewCart": "View cart",
+    "inStock": "In stock",
+    "lowStock": "Only {count} left",
+    "details": "Details",
+    "close": "Close",
+    "related": "You may also like"
+  },
+  "cart": {
+    "title": "Your cart",
+    "itemsInCart": "{count, plural, one {# item} other {# items}}",
+    "close": "Close cart",
+    "empty": "Your cart is empty.",
+    "continueShopping": "Continue shopping",
+    "unavailable": "No longer available. Please remove it.",
+    "cartLoadError": "Couldn't verify your cart items right now.",
+    "retry": "Retry",
+    "maxStock": "Max. {max} available",
+    "remove": "Remove",
+    "summary": "Order summary",
+    "total": "Total",
+    "codNote": "Payment: cash on delivery. Final prices are confirmed when you place the order.",
+    "fixItems": "Remove the unavailable items to continue.",
+    "checkout": "Checkout",
+    "clearBasket": "Clear basket",
+    "loginRequired": "Your cart is saved on this device. Log in or sign up to place your order.",
+    "login": "Log in to order",
+    "register": "Create an account"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "backToProducts": "Back to products",
+    "chooseCheckout": "Log in or create an account, or continue as a guest.",
+    "loginOrRegister": "Log in / Register",
+    "continueAsGuest": "Continue as guest",
+    "details": "Delivery details",
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "address": "Address",
+    "city": "City",
+    "notes": "Notes (optional)",
+    "notesHint": "E.g. floor, door code, preferred time.",
+    "saveDetails": "Save these details to my profile for next time",
+    "summary": "Your order",
+    "payment": "Payment",
+    "cod": "Cash on delivery",
+    "placeOrder": "Place order",
+    "placing": "Placing order…",
+    "placedToast": "Order placed successfully. Thank you!",
+    "redirecting": "Order placed. Redirecting…",
+    "guestPlaced": "Order {orderNumber} placed successfully!",
+    "guestPlacedDetails": "Thank you for your order. We’ll use the email address you provided if we need to contact you."
+  },
+  "orders": {
+    "title": "My orders",
+    "empty": "You have no orders yet.",
+    "shop": "Start shopping",
+    "continueShopping": "Continue shopping",
+    "items": "{count, plural, one {# item} other {# items}}",
+    "placedTitle": "Order placed successfully!",
+    "placedText": "Your order is confirmed. You can review it and track its status below. Payment is due in cash on delivery.",
+    "cancelled": "Your order was cancelled.",
+    "total": "Total",
+    "delivery": "Delivery",
+    "notes": "Notes",
+    "payment": "Payment",
+    "cod": "Cash on delivery",
+    "payment_pending": "To be paid on delivery",
+    "payment_collected": "Paid",
+    "payment_void": "Cancelled",
+    "cancel": "Cancel order",
+    "cancelRequest": "Request cancellation",
+    "cancelConfirm": "Send a cancellation request to the shop administrator?",
+    "cancelHint": "You can request cancellation while the order is pending. It will only be cancelled after an administrator approves.",
+    "cancellation_pending": "Cancellation request pending admin review.",
+    "cancellation_approved": "Cancellation request approved. This order has been cancelled.",
+    "cancellation_denied": "Cancellation request was denied. The order remains active. You may send another request while it is pending."
+  },
+  "status": {
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled"
+  },
+  "profile": {
+    "title": "My profile",
+    "details": "Personal and delivery details",
+    "detailsHint": "These details are filled in automatically at checkout.",
+    "saved": "Saved.",
+    "email": "Email",
+    "name": "Account name",
+    "fullName": "Full name for delivery",
+    "phone": "Phone number",
+    "address": "Address",
+    "city": "City",
+    "save": "Save changes",
+    "saving": "Saving…",
+    "password": "Change password",
+    "passwordVerificationHint": "Send a one-time verification code to your account email before changing your password. Codes expire after 10 minutes.",
+    "passwordChanged": "Password changed. Other devices were signed out.",
+    "verificationCodeSent": "A verification code has been sent to your account email.",
+    "sendVerificationCode": "Send email verification code",
+    "sendingCode": "Sending code…",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Re-enter new password",
+    "passwordHint": "At least 10 characters, with letters and numbers.",
+    "changePassword": "Change password"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "registerTitle": "Create your account",
+    "registerHint": "Only your name, email and a password. Delivery details can be added later.",
+    "forgotTitle": "Forgot your password?",
+    "forgotHint": "Enter your email and we will send a verification code to reset your password.",
+    "forgotSent": "If an account exists for that email, we have sent a verification code. Check your inbox.",
+    "resetTitle": "Choose a new password",
+    "resetInvalid": "This link is invalid or has expired.",
+    "requestNew": "Get password reset help",
+    "resetSubmit": "Save new password",
+    "resetDone": "Password updated. You can log in now.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "newPassword": "New password",
+    "confirmPassword": "Re-enter new password",
+    "passwordHint": "At least 10 characters, with letters and numbers.",
+    "login": "Log in",
+    "register": "Create account",
+    "signingIn": "Signing in…",
+    "creating": "Creating…",
+    "sending": "Sending…",
+    "saving": "Saving…",
+    "sendLink": "Send verification code",
+    "verificationCode": "Email verification code",
+    "resendCode": "Resend verification code",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "forgot": "Forgot password?",
+    "noAccount": "No account yet? Sign up",
+    "haveAccount": "Already have an account? Log in",
+    "backToLogin": "Back to log in"
+  },
+  "reviews": {
+    "title": "Customer reviews",
+    "metaDescription": "Read what our customers say about our shop.",
+    "count": "{count, plural, one {# review} other {# reviews}}",
+    "editYours": "Edit your review",
+    "leave": "Leave a review",
+    "optional": "Optional. Tell us what you think about the website and service.",
+    "loginToReview": "Log in to leave a review",
+    "rating": "Rating",
+    "comment": "Your comment",
+    "submit": "Submit review",
+    "sending": "Sending…",
+    "thanks": "Thank you for your review!",
+    "none": "No reviews yet. Be the first!"
+  },
+  "errors": {
+    "login_required": "Please log in to continue.",
+    "rate_limited": "Too many attempts. Please wait a few minutes and try again.",
+    "contact_rate_limited": "You’ve reached the limit of 2 messages per 24 hours for this email address. Please try again later.",
+    "invalid_credentials": "Incorrect email or password.",
+    "email_unavailable": "Password reset email is not configured. Please contact the shop for help.",
+    "email_send_failed": "We couldn't send the verification email. Please try again later or contact the shop for help.",
+    "cancellation_request_pending": "A cancellation request is already awaiting review.",
+    "cancellation_request_closed": "This cancellation request has already been reviewed.",
+    "reset_invalid": "The verification code is incorrect or has expired. Request a new code and try again.",
+    "cart_empty": "Your cart is empty.",
+    "cart_too_large": "Your cart has too many different items.",
+    "insufficient_stock": "Not enough stock for: {items}. Please lower the quantity in your cart.",
+    "product_unavailable": "One of the products is no longer available. Please review your cart.",
+    "quantity_limit": "The maximum quantity per product was exceeded.",
+    "order_not_cancellable": "This order can no longer be cancelled. Please contact us.",
+    "not_found": "Not found.",
+    "forbidden": "You are not allowed to do that.",
+    "invalid_transition": "That status change is not allowed.",
+    "stock_negative": "Stock cannot go below zero.",
+    "brand_or_category_missing": "The selected brand or category no longer exists.",
+    "unexpected": "Something went wrong. Please try again."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "too_long": "This text is too long.",
+    "email_invalid": "Enter a valid email address.",
+    "email_taken": "An account with this email already exists.",
+    "password_short": "Use at least 10 characters.",
+    "password_long": "Password is too long (max 128).",
+    "password_weak": "Include at least one letter and one number.",
+    "password_wrong": "Current password is incorrect.",
+    "password_same": "Choose a password that is different from your current password.",
+    "password_mismatch": "The passwords do not match. Re-enter the same password in both fields.",
+    "verification_code_invalid": "Enter the 6-digit verification code from your email.",
+    "phone_invalid": "Enter a valid phone number.",
+    "number_invalid": "Enter a valid number.",
+    "quantity_invalid": "Enter a whole number.",
+    "price_invalid": "Enter a valid price, e.g. 2.50.",
+    "rating_invalid": "Choose a rating from 1 to 5.",
+    "image_invalid": "This image is not allowed.",
+    "name_taken": "This name is already in use.",
+    "cart_empty": "Your cart is empty.",
+    "cart_too_large": "Your cart has too many different items.",
+    "message_short": "Please write at least 10 characters.",
+    "invalid": "This value is not valid."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or was moved.",
+    "home": "Go to homepage",
+    "shop": "Browse products"
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "An unexpected error occurred. Please try again.",
+    "retry": "Try again",
+    "home": "Go to homepage"
+  }
+}

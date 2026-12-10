@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/*
+ * ============  checko.al THEME  (change the look of the whole site right here)  ============
+ *   60%  surface  #EAF4FB  page background
+ *   30%  brand    #0B4A6F  navbar, hero, footer, headings
+ *   10%  accent   #FF6B5A  buttons and highlights
+ * The default Tailwind "black" and "neutral" colours are re-mapped to the palette on purpose, so every existing
+ * screen (cart, checkout, admin ...) automatically follows the theme without editing each component.
+ */
+@theme {
+  --color-surface: #EAF4FB;
+  --color-brand: #0B4A6F;
+  --color-brand-dark: #083A59;
+  --color-accent: #FF6B5A;
+  --color-accent-dark: #F0503F;
+  --color-ink: #0A2F46;      /* darkest text, also used on top of the accent colour (better contrast than white) */
+  --color-line: #C5DBEA;     /* borders and dividers */
+
+  --color-black: #0B4A6F;
+  --color-neutral-50: #F4F9FD;
+  --color-neutral-100: #E1EEF8;
+  --color-neutral-200: #D2E5F2;
+  --color-neutral-300: #BCD6E8;
+  --color-neutral-400: #8FB0C6;
+  --color-neutral-500: #5F849C;
+  --color-neutral-600: #44687F;
+  --color-neutral-700: #2F5670;
+  --color-neutral-800: #1D4560;
+  --color-neutral-900: #0A2F46;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+}
+
+@keyframes cart-drawer-enter {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes mobile-menu-slide-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes toast-enter {
+  from { opacity: 0; translate: 0 -1rem; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes toast-slide-down {
+  from { translate: 0 -100%; }
+  to { translate: 0 0; }
+}
+
+.product-listing-page-transition {
+  animation: product-listing-page-enter 240ms cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes product-listing-page-enter {
+  from { opacity: 0; transform: translateY(0.5rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@layer components {
+  .toast-notification { animation-duration: 240ms; animation-timing-function: ease-out; animation-fill-mode: both; }
+  .toast-enter { animation-name: toast-enter; }
+  .toast-slide-down { animation-name: toast-slide-down; }
+  /* primary action = accent colour */
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-accent bg-accent px-4 py-2 text-sm font-semibold text-ink transition-colors hover:border-accent-dark hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-outline { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-brand bg-white px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-surface disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-neutral-500 focus:border-brand disabled:bg-neutral-100; }
+  .input[aria-invalid="true"], .input:user-invalid { @apply border-red-600 focus:border-red-600; }
+  .quantity-input { appearance: textfield; }
+  .quantity-input::-webkit-inner-spin-button,
+  .quantity-input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  .label { @apply mb-1 block text-sm font-medium; }
+  .card { @apply rounded-xl border border-line bg-white shadow-sm; }
+  .badge { @apply inline-block rounded-full border border-brand/30 bg-white px-2.5 py-0.5 text-xs font-semibold text-brand; }
+  .skeleton { @apply animate-pulse rounded bg-neutral-200; }
+  .brand-carousel-scroll { scrollbar-width: none; }
+  .brand-carousel-scroll::-webkit-scrollbar { display: none; }
+  .brand-carousel-item { flex: 0 0 21%; }
+  @media (min-width: 1280px) { .brand-carousel-item { flex-basis: 15.75%; } }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--color-line); border-radius: 0.75rem; background: #fff; }
+  .tbl { @apply w-full min-w-[640px] border-collapse text-left text-sm; }
+  .tbl th { @apply border-b border-line bg-neutral-100 px-3 py-2 font-semibold whitespace-nowrap; }
+  .tbl td { @apply border-b border-line px-3 py-2 align-top; }
+  .alert { @apply rounded-lg border border-line bg-white px-4 py-3 text-sm text-ink; }
+  .alert-error { @apply border-2 border-red-600 font-medium text-red-700; }
+}
+
+@media (min-width: 900px) {
+  .product-listing-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 359px) {
+  .product-listing-grid { grid-template-columns: minmax(0, 1fr); }
+}
